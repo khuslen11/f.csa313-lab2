@@ -1,0 +1,1197 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1757440254775,819,home page,200,OK,Thread Group 1-1,text,true,,167477,324,25,25,https://www.royalroad.com/home,552,0,191
+1757440254775,557,home page-0,302,Found,Thread Group 1-1,,true,,723,119,25,25,https://www.royalroad.com/,552,0,191
+1757440255336,258,home page-1,200,OK,Thread Group 1-1,text,true,,166754,205,25,25,https://www.royalroad.com/home,139,0,0
+1757440254923,702,home page,200,OK,Thread Group 1-2,text,true,,167430,324,25,25,https://www.royalroad.com/home,405,0,44
+1757440254923,410,home page-0,302,Found,Thread Group 1-2,,true,,729,119,25,25,https://www.royalroad.com/,405,0,44
+1757440255336,289,home page-1,200,OK,Thread Group 1-2,text,true,,166701,205,25,25,https://www.royalroad.com/home,258,0,0
+1757440255123,597,home page,200,OK,Thread Group 1-3,text,true,,168154,324,26,26,https://www.royalroad.com/home,373,0,27
+1757440255123,373,home page-0,302,Found,Thread Group 1-3,,true,,725,119,26,26,https://www.royalroad.com/,373,0,27
+1757440255497,223,home page-1,200,OK,Thread Group 1-3,text,true,,167429,205,26,26,https://www.royalroad.com/home,200,0,0
+1757440255324,435,home page,200,OK,Thread Group 1-4,text,true,,167457,324,26,26,https://www.royalroad.com/home,263,0,26
+1757440255324,263,home page-0,302,Found,Thread Group 1-4,,true,,727,119,26,26,https://www.royalroad.com/,263,0,26
+1757440255588,171,home page-1,200,OK,Thread Group 1-4,text,true,,166730,205,26,26,https://www.royalroad.com/home,153,0,0
+1757440255721,339,home page,200,OK,Thread Group 1-6,text,true,,167344,324,27,27,https://www.royalroad.com/home,146,0,20
+1757440255721,146,home page-0,302,Found,Thread Group 1-6,,true,,739,119,27,27,https://www.royalroad.com/,146,0,20
+1757440255868,192,home page-1,200,OK,Thread Group 1-6,text,true,,166605,205,27,27,https://www.royalroad.com/home,169,0,0
+1757440255518,867,home page,200,OK,Thread Group 1-5,text,true,,167851,323,29,29,https://www.royalroad.com/home,176,0,21
+1757440255518,176,home page-0,302,Found,Thread Group 1-5,,true,,726,119,29,29,https://www.royalroad.com/,176,0,21
+1757440255694,691,home page-1,200,OK,Thread Group 1-5,text,true,,167125,204,29,29,https://www.royalroad.com/home,670,0,0
+1757440256122,329,home page,200,OK,Thread Group 1-8,text,true,,167865,324,29,29,https://www.royalroad.com/home,145,0,19
+1757440256122,145,home page-0,302,Found,Thread Group 1-8,,true,,727,119,29,29,https://www.royalroad.com/,145,0,19
+1757440256268,183,home page-1,200,OK,Thread Group 1-8,text,true,,167138,205,29,29,https://www.royalroad.com/home,155,0,0
+1757440255924,743,home page,200,OK,Thread Group 1-7,text,true,,167795,324,30,30,https://www.royalroad.com/home,152,0,26
+1757440255924,152,home page-0,302,Found,Thread Group 1-7,,true,,729,119,30,30,https://www.royalroad.com/,152,0,26
+1757440256077,590,home page-1,200,OK,Thread Group 1-7,text,true,,167066,205,30,30,https://www.royalroad.com/home,333,0,0
+1757440256324,428,home page,200,OK,Thread Group 1-9,text,true,,167824,324,31,31,https://www.royalroad.com/home,150,0,24
+1757440256324,150,home page-0,302,Found,Thread Group 1-9,,true,,729,119,31,31,https://www.royalroad.com/,150,0,24
+1757440256475,277,home page-1,200,OK,Thread Group 1-9,text,true,,167095,205,31,31,https://www.royalroad.com/home,150,0,0
+1757440256524,563,home page,200,OK,Thread Group 1-10,text,true,,167328,322,32,32,https://www.royalroad.com/home,224,0,24
+1757440256524,224,home page-0,302,Found,Thread Group 1-10,,true,,731,119,32,32,https://www.royalroad.com/,224,0,24
+1757440256748,339,home page-1,200,OK,Thread Group 1-10,text,true,,166597,203,32,32,https://www.royalroad.com/home,203,0,0
+1757440256723,376,home page,200,OK,Thread Group 1-11,text,true,,167423,323,32,32,https://www.royalroad.com/home,172,0,47
+1757440256723,172,home page-0,302,Found,Thread Group 1-11,,true,,724,119,32,32,https://www.royalroad.com/,172,0,47
+1757440256896,203,home page-1,200,OK,Thread Group 1-11,text,true,,166699,204,32,32,https://www.royalroad.com/home,166,0,0
+1757440256917,328,home page,200,OK,Thread Group 1-12,text,true,,167419,324,33,33,https://www.royalroad.com/home,154,0,22
+1757440256917,154,home page-0,302,Found,Thread Group 1-12,,true,,727,119,33,33,https://www.royalroad.com/,154,0,22
+1757440257072,173,home page-1,200,OK,Thread Group 1-12,text,true,,166692,205,33,33,https://www.royalroad.com/home,149,0,0
+1757440257119,481,home page,200,OK,Thread Group 1-13,text,true,,167384,324,35,35,https://www.royalroad.com/home,216,0,23
+1757440257119,216,home page-0,302,Found,Thread Group 1-13,,true,,723,119,35,35,https://www.royalroad.com/,216,0,23
+1757440257335,265,home page-1,200,OK,Thread Group 1-13,text,true,,166661,205,35,35,https://www.royalroad.com/home,147,0,0
+1757440257325,376,home page,200,OK,Thread Group 1-14,text,true,,167482,324,35,35,https://www.royalroad.com/home,153,0,25
+1757440257325,153,home page-0,302,Found,Thread Group 1-14,,true,,721,119,35,35,https://www.royalroad.com/,153,0,25
+1757440257479,222,home page-1,200,OK,Thread Group 1-14,text,true,,166761,205,35,35,https://www.royalroad.com/home,138,0,0
+1757440257525,446,home page,200,OK,Thread Group 1-15,text,true,,167499,324,37,37,https://www.royalroad.com/home,173,0,30
+1757440257525,173,home page-0,302,Found,Thread Group 1-15,,true,,725,119,37,37,https://www.royalroad.com/,173,0,30
+1757440257698,273,home page-1,200,OK,Thread Group 1-15,text,true,,166774,205,37,37,https://www.royalroad.com/home,155,0,0
+1757440257722,534,home page,200,OK,Thread Group 1-16,text,true,,167804,324,38,38,https://www.royalroad.com/home,240,0,25
+1757440257722,240,home page-0,302,Found,Thread Group 1-16,,true,,725,119,38,38,https://www.royalroad.com/,240,0,25
+1757440257962,294,home page-1,200,OK,Thread Group 1-16,text,true,,167079,205,38,38,https://www.royalroad.com/home,154,0,0
+1757440257924,388,home page,200,OK,Thread Group 1-17,text,true,,167485,324,38,38,https://www.royalroad.com/home,160,0,30
+1757440257924,160,home page-0,302,Found,Thread Group 1-17,,true,,735,119,38,38,https://www.royalroad.com/,160,0,30
+1757440258085,227,home page-1,200,OK,Thread Group 1-17,text,true,,166750,205,38,38,https://www.royalroad.com/home,153,0,0
+1757440258119,462,home page,200,OK,Thread Group 1-18,text,true,,167803,324,40,40,https://www.royalroad.com/home,184,0,22
+1757440258119,184,home page-0,302,Found,Thread Group 1-18,,true,,731,119,40,40,https://www.royalroad.com/,184,0,22
+1757440258303,278,home page-1,200,OK,Thread Group 1-18,text,true,,167072,205,40,40,https://www.royalroad.com/home,139,0,0
+1757440258319,488,home page,200,OK,Thread Group 1-19,text,true,,167539,324,41,41,https://www.royalroad.com/home,234,0,18
+1757440258319,234,home page-0,302,Found,Thread Group 1-19,,true,,733,119,41,41,https://www.royalroad.com/,234,0,18
+1757440258554,253,home page-1,200,OK,Thread Group 1-19,text,true,,166806,205,41,41,https://www.royalroad.com/home,137,0,0
+1757440258526,399,home page,200,OK,Thread Group 1-20,text,true,,167364,324,42,42,https://www.royalroad.com/home,155,0,28
+1757440258526,155,home page-0,302,Found,Thread Group 1-20,,true,,723,119,42,42,https://www.royalroad.com/,155,0,28
+1757440258682,243,home page-1,200,OK,Thread Group 1-20,text,true,,166641,205,42,42,https://www.royalroad.com/home,139,0,0
+1757440258722,454,home page,200,OK,Thread Group 1-21,text,true,,167503,324,43,43,https://www.royalroad.com/home,180,0,25
+1757440258722,180,home page-0,302,Found,Thread Group 1-21,,true,,725,119,43,43,https://www.royalroad.com/,180,0,25
+1757440258903,273,home page-1,200,OK,Thread Group 1-21,text,true,,166778,205,43,43,https://www.royalroad.com/home,155,0,0
+1757440259123,328,home page,200,OK,Thread Group 1-23,text,true,,167439,324,44,44,https://www.royalroad.com/home,154,0,27
+1757440259123,154,home page-0,302,Found,Thread Group 1-23,,true,,727,119,44,44,https://www.royalroad.com/,154,0,27
+1757440259278,173,home page-1,200,OK,Thread Group 1-23,text,true,,166712,205,44,44,https://www.royalroad.com/home,150,0,0
+1757440258922,699,home page,200,OK,Thread Group 1-22,text,true,,167406,324,45,45,https://www.royalroad.com/home,518,0,20
+1757440258922,518,home page-0,302,Found,Thread Group 1-22,,true,,729,119,45,45,https://www.royalroad.com/,518,0,20
+1757440259441,180,home page-1,200,OK,Thread Group 1-22,text,true,,166677,205,45,45,https://www.royalroad.com/home,156,0,0
+1757440259323,327,home page,200,OK,Thread Group 1-24,text,true,,167416,323,45,45,https://www.royalroad.com/home,154,0,28
+1757440259323,154,home page-0,302,Found,Thread Group 1-24,,true,,724,119,45,45,https://www.royalroad.com/,154,0,28
+1757440259477,173,home page-1,200,OK,Thread Group 1-24,text,true,,166692,204,45,45,https://www.royalroad.com/home,151,0,0
+1757440259612,238,search,200,OK,Thread Group 1-1,text,true,,114611,468,46,46,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,197,0,0
+1757440259628,222,search,200,OK,Thread Group 1-2,text,true,,114623,468,46,46,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,200,0,0
+1757440259523,331,home page,200,OK,Thread Group 1-25,text,true,,167718,324,46,46,https://www.royalroad.com/home,147,0,21
+1757440259523,147,home page-0,302,Found,Thread Group 1-25,,true,,731,119,46,46,https://www.royalroad.com/,147,0,21
+1757440259671,183,home page-1,200,OK,Thread Group 1-25,text,true,,166987,205,46,46,https://www.royalroad.com/home,149,0,0
+1757440259728,164,search,200,OK,Thread Group 1-3,text,true,,114611,468,46,46,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,137,0,0
+1757440259761,208,search,200,OK,Thread Group 1-4,text,true,,114617,468,47,47,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,156,0,0
+1757440260068,481,search,200,OK,Thread Group 1-6,text,true,,114630,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,364,0,0
+1757440259720,865,home page,200,OK,Thread Group 1-26,text,true,,167457,324,50,50,https://www.royalroad.com/home,152,0,25
+1757440259720,152,home page-0,302,Found,Thread Group 1-26,,true,,729,119,50,50,https://www.royalroad.com/,152,0,25
+1757440259872,713,home page-1,200,OK,Thread Group 1-26,text,true,,166728,205,50,50,https://www.royalroad.com/home,691,0,0
+1757440260391,255,search,200,OK,Thread Group 1-5,text,true,,114626,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,158,0,0
+1757440260459,249,search,200,OK,Thread Group 1-8,text,true,,114630,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,152,0,0
+1757440260326,432,home page,200,OK,Thread Group 1-29,text,true,,167123,325,50,50,https://www.royalroad.com/home,216,0,28
+1757440260326,216,home page-0,302,Found,Thread Group 1-29,,true,,728,119,50,50,https://www.royalroad.com/,216,0,28
+1757440260542,216,home page-1,200,OK,Thread Group 1-29,text,true,,166395,206,50,50,https://www.royalroad.com/home,166,0,0
+1757440259922,855,home page,200,OK,Thread Group 1-27,text,true,,167828,324,50,50,https://www.royalroad.com/home,653,0,21
+1757440259922,653,home page-0,302,Found,Thread Group 1-27,,true,,723,119,50,50,https://www.royalroad.com/,653,0,21
+1757440260575,202,home page-1,200,OK,Thread Group 1-27,text,true,,167105,205,50,50,https://www.royalroad.com/home,158,0,0
+1757440260123,698,home page,200,OK,Thread Group 1-28,text,true,,167757,325,50,50,https://www.royalroad.com/home,452,0,26
+1757440260123,452,home page-0,302,Found,Thread Group 1-28,,true,,730,119,50,50,https://www.royalroad.com/,452,0,26
+1757440260575,246,home page-1,200,OK,Thread Group 1-28,text,true,,167027,206,50,50,https://www.royalroad.com/home,156,0,0
+1757440260525,330,home page,200,OK,Thread Group 1-30,text,true,,168230,325,50,50,https://www.royalroad.com/home,155,0,29
+1757440260525,155,home page-0,302,Found,Thread Group 1-30,,true,,730,119,50,50,https://www.royalroad.com/,155,0,29
+1757440260681,174,home page-1,200,OK,Thread Group 1-30,text,true,,167500,206,50,50,https://www.royalroad.com/home,151,0,0
+1757440260674,199,search,200,OK,Thread Group 1-7,text,true,,114626,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,147,0,0
+1757440260756,159,search,200,OK,Thread Group 1-9,text,true,,114623,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,135,0,0
+1757440261106,124,search,429,Too Many Requests,Thread Group 1-11,,false,Response was null,614,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,124,0,0
+1757440261122,148,home page,429,Too Many Requests,Thread Group 1-33,,false,Response was null,725,119,50,50,https://www.royalroad.com/,148,0,24
+1757440261321,149,home page,429,Too Many Requests,Thread Group 1-34,,false,Response was null,723,119,50,50,https://www.royalroad.com/,149,0,24
+1757440261100,433,search,200,OK,Thread Group 1-10,text,true,,114631,466,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,204,0,0
+1757440261250,325,search,200,OK,Thread Group 1-12,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,300,0,0
+1757440260721,1030,home page,200,OK,Thread Group 1-31,text,true,,167815,325,50,50,https://www.royalroad.com/home,855,0,28
+1757440260721,855,home page-0,302,Found,Thread Group 1-31,,true,,726,119,50,50,https://www.royalroad.com/,855,0,28
+1757440261576,175,home page-1,200,OK,Thread Group 1-31,text,true,,167089,206,50,50,https://www.royalroad.com/home,142,0,0
+1757440260922,831,home page,200,OK,Thread Group 1-32,text,true,,167912,325,50,50,https://www.royalroad.com/home,654,0,20
+1757440260922,654,home page-0,302,Found,Thread Group 1-32,,true,,726,119,50,50,https://www.royalroad.com/,654,0,20
+1757440261576,177,home page-1,200,OK,Thread Group 1-32,text,true,,167186,206,50,50,https://www.royalroad.com/home,149,0,0
+1757440261603,261,search,200,OK,Thread Group 1-13,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,223,0,0
+1757440261524,346,home page,200,OK,Thread Group 1-35,text,true,,167835,325,50,50,https://www.royalroad.com/home,156,0,26
+1757440261524,156,home page-0,302,Found,Thread Group 1-35,,true,,732,119,50,50,https://www.royalroad.com/,156,0,26
+1757440261680,190,home page-1,200,OK,Thread Group 1-35,text,true,,167103,206,50,50,https://www.royalroad.com/home,160,0,0
+1757440261709,165,search,200,OK,Thread Group 1-14,text,true,,114615,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440261719,413,home page,200,OK,Thread Group 1-36,text,true,,167828,325,50,50,https://www.royalroad.com/home,155,0,29
+1757440261719,155,home page-0,302,Found,Thread Group 1-36,,true,,728,119,50,50,https://www.royalroad.com/,155,0,29
+1757440261874,258,home page-1,200,OK,Thread Group 1-36,text,true,,167100,206,50,50,https://www.royalroad.com/home,141,0,0
+1757440261973,391,search,200,OK,Thread Group 1-15,text,true,,114625,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,363,0,0
+1757440262263,189,search,200,OK,Thread Group 1-16,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440262119,364,home page,200,OK,Thread Group 1-38,text,true,,167090,324,50,50,https://www.royalroad.com/home,154,0,26
+1757440262119,154,home page-0,302,Found,Thread Group 1-38,,true,,729,119,50,50,https://www.royalroad.com/,154,0,26
+1757440262273,210,home page-1,200,OK,Thread Group 1-38,text,true,,166361,205,50,50,https://www.royalroad.com/home,179,0,0
+1757440262318,204,search,200,OK,Thread Group 1-17,text,true,,114625,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440261921,624,home page,200,OK,Thread Group 1-37,text,true,,167842,324,50,50,https://www.royalroad.com/home,404,0,18
+1757440261921,404,home page-0,302,Found,Thread Group 1-37,,true,,725,119,50,50,https://www.royalroad.com/,404,0,18
+1757440262325,220,home page-1,200,OK,Thread Group 1-37,text,true,,167117,205,50,50,https://www.royalroad.com/home,197,0,0
+1757440262589,208,search,200,OK,Thread Group 1-18,text,true,,114613,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440262518,331,home page,200,OK,Thread Group 1-40,text,true,,167824,325,50,50,https://www.royalroad.com/home,152,0,26
+1757440262518,152,home page-0,302,Found,Thread Group 1-40,,true,,728,119,50,50,https://www.royalroad.com/,152,0,26
+1757440262671,178,home page-1,200,OK,Thread Group 1-40,text,true,,167096,206,50,50,https://www.royalroad.com/home,158,0,0
+1757440262815,191,search,200,OK,Thread Group 1-19,text,true,,114623,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,135,0,0
+1757440262932,158,search,200,OK,Thread Group 1-20,text,true,,114623,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,135,0,0
+1757440263182,124,search,429,Too Many Requests,Thread Group 1-21,,false,Response was null,618,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,124,0,0
+1757440262322,1166,home page,200,OK,Thread Group 1-39,text,true,,168207,325,50,50,https://www.royalroad.com/home,191,0,29
+1757440262322,191,home page-0,302,Found,Thread Group 1-39,,true,,726,119,50,50,https://www.royalroad.com/,191,0,29
+1757440262513,975,home page-1,200,OK,Thread Group 1-39,text,true,,167481,206,50,50,https://www.royalroad.com/home,948,0,0
+1757440263122,374,home page,200,OK,Thread Group 1-43,text,true,,167407,325,50,50,https://www.royalroad.com/home,157,0,25
+1757440263122,157,home page-0,302,Found,Thread Group 1-43,,true,,730,119,50,50,https://www.royalroad.com/,157,0,25
+1757440263279,217,home page-1,200,OK,Thread Group 1-43,text,true,,166677,206,50,50,https://www.royalroad.com/home,159,0,0
+1757440262724,899,home page,200,OK,Thread Group 1-41,text,true,,167335,325,50,50,https://www.royalroad.com/home,703,0,33
+1757440262724,703,home page-0,302,Found,Thread Group 1-41,,true,,732,119,50,50,https://www.royalroad.com/,703,0,33
+1757440263428,195,home page-1,200,OK,Thread Group 1-41,text,true,,166603,206,50,50,https://www.royalroad.com/home,172,0,0
+1757440263458,190,search,200,OK,Thread Group 1-23,text,true,,114617,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,155,0,0
+1757440263522,144,home page,429,Too Many Requests,Thread Group 1-45,,false,Response was null,726,119,50,50,https://www.royalroad.com/,144,0,19
+1757440263623,152,search,200,OK,Thread Group 1-22,text,true,,114627,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,131,0,0
+1757440263657,158,search,200,OK,Thread Group 1-24,text,true,,114618,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,135,0,0
+1757440263321,596,home page,200,OK,Thread Group 1-44,text,true,,168225,325,50,50,https://www.royalroad.com/home,415,0,64
+1757440263321,415,home page-0,302,Found,Thread Group 1-44,,true,,726,119,50,50,https://www.royalroad.com/,415,0,64
+1757440263737,180,home page-1,200,OK,Thread Group 1-44,text,true,,167499,206,50,50,https://www.royalroad.com/home,146,0,0
+1757440262921,1001,home page,200,OK,Thread Group 1-42,text,true,,167445,325,50,50,https://www.royalroad.com/home,815,0,24
+1757440262921,815,home page-0,302,Found,Thread Group 1-42,,true,,728,119,50,50,https://www.royalroad.com/,815,0,24
+1757440263737,185,home page-1,200,OK,Thread Group 1-42,text,true,,166717,206,50,50,https://www.royalroad.com/home,149,0,0
+1757440263861,172,search,200,OK,Thread Group 1-25,text,true,,114628,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,140,0,0
+1757440263974,130,clicking mother of learning,429,Too Many Requests,Thread Group 1-4,,false,Response was null,618,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,130,0,0
+1757440263858,256,clicking mother of learning,200,OK,Thread Group 1-2,text,true,,243708,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,201,0,0
+1757440263899,217,clicking mother of learning,200,OK,Thread Group 1-3,text,true,,243716,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,190,0,0
+1757440264325,152,home page,429,Too Many Requests,Thread Group 1-49,,false,Response was null,719,119,50,50,https://www.royalroad.com/,152,0,28
+1757440263724,843,home page,200,OK,Thread Group 1-46,text,true,,168210,325,50,50,https://www.royalroad.com/home,150,0,24
+1757440263724,150,home page-0,302,Found,Thread Group 1-46,,true,,734,119,50,50,https://www.royalroad.com/,150,0,24
+1757440263874,693,home page-1,200,OK,Thread Group 1-46,text,true,,167476,206,50,50,https://www.royalroad.com/home,679,0,0
+1757440264522,148,home page,429,Too Many Requests,Thread Group 1-50,,false,Response was null,729,119,50,50,https://www.royalroad.com/,148,0,24
+1757440264124,575,home page,200,OK,Thread Group 1-48,text,true,,167856,325,50,50,https://www.royalroad.com/home,401,0,23
+1757440264124,401,home page-0,302,Found,Thread Group 1-48,,true,,730,119,50,50,https://www.royalroad.com/,401,0,23
+1757440264526,173,home page-1,200,OK,Thread Group 1-48,text,true,,167126,206,50,50,https://www.royalroad.com/home,147,0,0
+1757440264588,124,search,429,Too Many Requests,Thread Group 1-26,,false,Response was null,604,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,124,0,0
+1757440264652,124,clicking mother of learning,429,Too Many Requests,Thread Group 1-5,,false,Response was null,608,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,124,0,0
+1757440264557,246,clicking mother of learning,200,OK,Thread Group 1-6,text,true,,243704,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,203,0,0
+1757440264712,235,clicking mother of learning,200,OK,Thread Group 1-8,text,true,,243720,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,199,0,0
+1757440264778,200,search,200,OK,Thread Group 1-27,text,true,,114628,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,159,0,0
+1757440264827,163,search,200,OK,Thread Group 1-28,text,true,,114613,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,136,0,0
+1757440263857,1141,clicking mother of learning,200,OK,Thread Group 1-1,text,true,,243710,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,1051,0,0
+1757440264862,161,search,200,OK,Thread Group 1-30,text,true,,114628,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,135,0,0
+1757440263923,1122,home page,200,OK,Thread Group 1-47,text,true,,167799,325,50,50,https://www.royalroad.com/home,912,0,21
+1757440263923,912,home page-0,302,Found,Thread Group 1-47,,true,,730,119,50,50,https://www.royalroad.com/,912,0,21
+1757440264835,210,home page-1,200,OK,Thread Group 1-47,text,true,,167069,206,50,50,https://www.royalroad.com/home,189,0,0
+1757440264879,246,clicking mother of learning,200,OK,Thread Group 1-7,text,true,,243720,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,204,0,0
+1757440264917,226,clicking mother of learning,200,OK,Thread Group 1-9,text,true,,243701,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,191,0,0
+1757440265276,275,search,200,OK,Thread Group 1-33,text,true,,114619,265,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,135,0,0
+1757440264765,900,search,200,OK,Thread Group 1-29,text,true,,114641,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,874,0,0
+1757440265238,441,clicking mother of learning,200,OK,Thread Group 1-11,text,true,,243709,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,295,0,0
+1757440265536,235,clicking mother of learning,200,OK,Thread Group 1-10,text,true,,243717,435,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,195,0,0
+1757440265476,335,search,200,OK,Thread Group 1-34,text,true,,114617,265,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,305,0,0
+1757440265759,173,search,200,OK,Thread Group 1-32,text,true,,114625,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,136,0,0
+1757440265757,179,search,200,OK,Thread Group 1-31,text,true,,114636,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,147,0,0
+1757440265581,425,clicking mother of learning,200,OK,Thread Group 1-12,text,true,,243729,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,327,0,0
+1757440265876,165,search,200,OK,Thread Group 1-35,text,true,,114624,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440265879,230,clicking mother of learning,200,OK,Thread Group 1-14,text,true,,243711,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,205,0,0
+1757440265869,250,clicking mother of learning,200,OK,Thread Group 1-13,text,true,,243704,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,213,0,0
+1757440266139,309,search,200,OK,Thread Group 1-36,text,true,,114637,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,197,0,0
+1757440266370,246,clicking mother of learning,200,OK,Thread Group 1-15,text,true,,243713,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,206,0,0
+1757440266490,206,search,200,OK,Thread Group 1-38,text,true,,114623,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,195,0,0
+1757440266459,275,clicking mother of learning,200,OK,Thread Group 1-16,text,true,,243708,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,250,0,0
+1757440266552,245,search,200,OK,Thread Group 1-37,text,true,,114632,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,145,0,0
+1757440266528,313,clicking mother of learning,200,OK,Thread Group 1-17,text,true,,243719,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,269,0,0
+1757440266856,256,search,200,OK,Thread Group 1-40,text,true,,114619,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,136,0,0
+1757440267013,254,clicking mother of learning,200,OK,Thread Group 1-19,text,true,,243727,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,209,0,0
+1757440266804,498,clicking mother of learning,200,OK,Thread Group 1-18,text,true,,243719,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,314,0,0
+1757440267095,273,clicking mother of learning,200,OK,Thread Group 1-20,text,true,,243720,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,201,0,0
+1757440267313,357,clicking mother of learning,200,OK,Thread Group 1-21,text,true,,243714,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,202,0,0
+1757440267496,248,search,200,OK,Thread Group 1-39,text,true,,114634,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,144,0,0
+1757440267630,154,search,200,OK,Thread Group 1-41,text,true,,114619,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440267502,288,search,200,OK,Thread Group 1-43,text,true,,114621,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,242,0,0
+1757440267655,231,clicking mother of learning,200,OK,Thread Group 1-23,text,true,,243722,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,192,0,0
+1757440267673,228,search,200,OK,Thread Group 1-45,text,true,,114617,264,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,174,0,0
+1757440267822,236,clicking mother of learning,200,OK,Thread Group 1-24,text,true,,243701,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,202,0,0
+1757440267781,285,clicking mother of learning,200,OK,Thread Group 1-22,text,true,,243710,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,233,0,0
+1757440267921,165,search,200,OK,Thread Group 1-44,text,true,,114628,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,137,0,0
+1757440267925,189,search,200,OK,Thread Group 1-42,text,true,,114609,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,144,0,0
+1757440268047,329,clicking mother of learning,200,OK,Thread Group 1-25,text,true,,243712,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,184,0,0
+1757440268112,496,home page,200,OK,Thread Group 1-4,text,true,,167726,814,50,50,https://www.royalroad.com/home,228,0,0
+1757440268112,228,home page-0,302,Found,Thread Group 1-4,,true,,613,405,50,50,https://www.royalroad.com/,228,0,0
+1757440268342,266,home page-1,200,OK,Thread Group 1-4,text,true,,167113,409,50,50,https://www.royalroad.com/home,146,0,0
+1757440268122,495,home page,200,OK,Thread Group 1-2,text,true,,167252,814,50,50,https://www.royalroad.com/home,218,0,0
+1757440268122,218,home page-0,302,Found,Thread Group 1-2,,true,,611,405,50,50,https://www.royalroad.com/,218,0,0
+1757440268342,275,home page-1,200,OK,Thread Group 1-2,text,true,,166641,409,50,50,https://www.royalroad.com/home,267,0,0
+1757440268574,166,search,200,OK,Thread Group 1-46,text,true,,114619,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,141,0,0
+1757440268717,137,clicking mother of learning,429,Too Many Requests,Thread Group 1-26,,false,Response was null,610,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,137,0,0
+1757440268706,166,search,200,OK,Thread Group 1-48,text,true,,114623,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440268782,124,home page,429,Too Many Requests,Thread Group 1-5,,false,Response was null,610,404,50,50,https://www.royalroad.com/,123,0,0
+1757440268122,795,home page,200,OK,Thread Group 1-3,text,true,,166651,814,50,50,https://www.royalroad.com/home,218,0,0
+1757440268122,218,home page-0,302,Found,Thread Group 1-3,,true,,619,405,50,50,https://www.royalroad.com/,218,0,0
+1757440268342,575,home page-1,200,OK,Thread Group 1-3,text,true,,166032,409,50,50,https://www.royalroad.com/home,562,0,0
+1757440268675,313,search,200,OK,Thread Group 1-50,text,true,,114613,265,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,281,0,0
+1757440268483,524,search,200,OK,Thread Group 1-49,text,true,,114627,265,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,480,0,0
+1757440268811,315,home page,200,OK,Thread Group 1-6,text,true,,166908,814,50,50,https://www.royalroad.com/home,125,0,0
+1757440268811,125,home page-0,302,Found,Thread Group 1-6,,true,,609,405,50,50,https://www.royalroad.com/,125,0,0
+1757440268937,189,home page-1,200,OK,Thread Group 1-6,text,true,,166299,409,50,50,https://www.royalroad.com/home,161,0,0
+1757440268996,259,clicking mother of learning,200,OK,Thread Group 1-28,text,true,,243699,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,196,0,0
+1757440269053,204,search,200,OK,Thread Group 1-47,text,true,,114627,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,144,0,0
+1757440268982,279,clicking mother of learning,200,OK,Thread Group 1-27,text,true,,243697,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,199,0,0
+1757440269030,260,clicking mother of learning,200,OK,Thread Group 1-30,text,true,,243727,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,202,0,0
+1757440268954,342,home page,200,OK,Thread Group 1-8,text,true,,167388,814,50,50,https://www.royalroad.com/home,128,0,0
+1757440268954,128,home page-0,302,Found,Thread Group 1-8,,true,,611,405,50,50,https://www.royalroad.com/,128,0,0
+1757440269083,213,home page-1,200,OK,Thread Group 1-8,text,true,,166777,409,50,50,https://www.royalroad.com/home,154,0,0
+1757440269131,324,home page,200,OK,Thread Group 1-7,text,true,,166601,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440269131,126,home page-0,302,Found,Thread Group 1-7,,true,,615,405,50,50,https://www.royalroad.com/,126,0,0
+1757440269257,198,home page-1,200,OK,Thread Group 1-7,text,true,,165986,409,50,50,https://www.royalroad.com/home,153,0,0
+1757440269672,246,clicking mother of learning,200,OK,Thread Group 1-29,text,true,,243715,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,213,0,0
+1757440269816,124,clicking mother of learning,429,Too Many Requests,Thread Group 1-34,,false,Response was null,614,234,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,124,0,0
+1757440269001,1005,home page,200,OK,Thread Group 1-1,text,true,,167053,814,50,50,https://www.royalroad.com/home,125,0,0
+1757440269001,125,home page-0,302,Found,Thread Group 1-1,,true,,619,405,50,50,https://www.royalroad.com/,125,0,0
+1757440269126,880,home page-1,200,OK,Thread Group 1-1,text,true,,166434,409,50,50,https://www.royalroad.com/home,847,0,0
+1757440269557,517,clicking mother of learning,200,OK,Thread Group 1-33,text,true,,243967,234,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,485,0,0
+1757440269778,343,home page,200,OK,Thread Group 1-10,text,true,,166492,810,50,50,https://www.royalroad.com/home,129,0,0
+1757440269778,129,home page-0,302,Found,Thread Group 1-10,,true,,615,403,50,50,https://www.royalroad.com/,129,0,0
+1757440269907,214,home page-1,200,OK,Thread Group 1-10,text,true,,165877,407,50,50,https://www.royalroad.com/home,162,0,0
+1757440269150,992,home page,200,OK,Thread Group 1-9,text,true,,167365,814,50,50,https://www.royalroad.com/home,787,0,0
+1757440269150,787,home page-0,302,Found,Thread Group 1-9,,true,,613,405,50,50,https://www.royalroad.com/,787,0,0
+1757440269937,205,home page-1,200,OK,Thread Group 1-9,text,true,,166752,409,50,50,https://www.royalroad.com/home,156,0,0
+1757440269938,245,clicking mother of learning,200,OK,Thread Group 1-32,text,true,,243701,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,204,0,0
+1757440269686,509,home page,200,OK,Thread Group 1-11,text,true,,167233,812,50,50,https://www.royalroad.com/home,291,0,0
+1757440269686,291,home page-0,302,Found,Thread Group 1-11,,true,,613,404,50,50,https://www.royalroad.com/,291,0,0
+1757440269977,218,home page-1,200,OK,Thread Group 1-11,text,true,,166620,408,50,50,https://www.royalroad.com/home,155,0,0
+1757440269941,262,clicking mother of learning,200,OK,Thread Group 1-31,text,true,,243709,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,220,0,0
+1757440270046,218,clicking mother of learning,200,OK,Thread Group 1-35,text,true,,243704,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,192,0,0
+1757440270116,255,home page,429,Too Many Requests,Thread Group 1-14,,false,Response was null,1217,814,50,50,https://www.royalroad.com/home,130,0,0
+1757440270116,130,home page-0,302,Found,Thread Group 1-14,,true,,613,405,50,50,https://www.royalroad.com/,130,0,0
+1757440270246,125,home page-1,429,Too Many Requests,Thread Group 1-14,,false,,604,409,50,50,https://www.royalroad.com/home,125,0,0
+1757440270454,346,clicking mother of learning,200,OK,Thread Group 1-36,text,true,,243719,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,196,0,0
+1757440270702,124,clicking mother of learning,429,Too Many Requests,Thread Group 1-38,,false,Response was null,608,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,124,0,0
+1757440270620,382,home page,200,OK,Thread Group 1-15,text,true,,167402,814,50,50,https://www.royalroad.com/home,205,0,0
+1757440270620,205,home page-0,302,Found,Thread Group 1-15,,true,,617,405,50,50,https://www.royalroad.com/,205,0,0
+1757440270826,176,home page-1,200,OK,Thread Group 1-15,text,true,,166785,409,50,50,https://www.royalroad.com/home,141,0,0
+1757440270011,1087,home page,200,OK,Thread Group 1-12,text,true,,167376,814,50,50,https://www.royalroad.com/home,131,0,0
+1757440270011,131,home page-0,302,Found,Thread Group 1-12,,true,,617,405,50,50,https://www.royalroad.com/,131,0,0
+1757440270142,956,home page-1,200,OK,Thread Group 1-12,text,true,,166759,409,50,50,https://www.royalroad.com/home,922,0,0
+1757440270800,301,clicking mother of learning,200,OK,Thread Group 1-37,text,true,,243719,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,189,0,0
+1757440270848,318,home page,200,OK,Thread Group 1-17,text,true,,166989,814,50,50,https://www.royalroad.com/home,130,0,0
+1757440270848,130,home page-0,302,Found,Thread Group 1-17,,true,,617,405,50,50,https://www.royalroad.com/,130,0,0
+1757440270979,187,home page-1,200,OK,Thread Group 1-17,text,true,,166372,409,50,50,https://www.royalroad.com/home,154,0,0
+1757440270740,441,home page,200,OK,Thread Group 1-16,text,true,,166609,814,50,50,https://www.royalroad.com/home,238,0,0
+1757440270740,238,home page-0,302,Found,Thread Group 1-16,,true,,621,405,50,50,https://www.royalroad.com/,238,0,0
+1757440270979,202,home page-1,200,OK,Thread Group 1-16,text,true,,165988,409,50,50,https://www.royalroad.com/home,154,0,0
+1757440270122,1105,home page,200,OK,Thread Group 1-13,text,true,,167007,814,50,50,https://www.royalroad.com/home,919,0,0
+1757440270122,919,home page-0,302,Found,Thread Group 1-13,,true,,617,405,50,50,https://www.royalroad.com/,919,0,0
+1757440271041,186,home page-1,200,OK,Thread Group 1-13,text,true,,166390,409,50,50,https://www.royalroad.com/home,149,0,0
+1757440271118,258,clicking mother of learning,200,OK,Thread Group 1-40,text,true,,243704,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,216,0,0
+1757440271272,250,home page,429,Too Many Requests,Thread Group 1-19,,false,Response was null,1229,814,50,50,https://www.royalroad.com/home,125,0,0
+1757440271272,125,home page-0,302,Found,Thread Group 1-19,,true,,613,405,50,50,https://www.royalroad.com/,125,0,0
+1757440271398,124,home page-1,429,Too Many Requests,Thread Group 1-19,,false,,616,409,50,50,https://www.royalroad.com/home,124,0,0
+1757440271789,123,clicking mother of learning,429,Too Many Requests,Thread Group 1-41,,false,Response was null,616,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,123,0,0
+1757440271759,274,clicking mother of learning,200,OK,Thread Group 1-39,text,true,,243729,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,232,0,0
+1757440271905,195,clicking mother of learning,429,Too Many Requests,Thread Group 1-45,,false,Response was null,608,233,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,195,0,0
+1757440271795,326,clicking mother of learning,200,OK,Thread Group 1-43,text,true,,243715,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,219,0,0
+1757440271678,470,home page,200,OK,Thread Group 1-21,text,true,,166556,814,50,50,https://www.royalroad.com/home,246,0,0
+1757440271678,246,home page-0,302,Found,Thread Group 1-21,,true,,619,405,50,50,https://www.royalroad.com/,246,0,0
+1757440271924,224,home page-1,200,OK,Thread Group 1-21,text,true,,165937,409,50,50,https://www.royalroad.com/home,181,0,0
+1757440271890,398,home page,200,OK,Thread Group 1-23,text,true,,166925,814,50,50,https://www.royalroad.com/home,210,0,0
+1757440271890,210,home page-0,302,Found,Thread Group 1-23,,true,,621,405,50,50,https://www.royalroad.com/,210,0,0
+1757440272100,188,home page-1,200,OK,Thread Group 1-23,text,true,,166304,409,50,50,https://www.royalroad.com/home,145,0,0
+1757440271372,924,home page,200,OK,Thread Group 1-20,text,true,,167001,814,50,50,https://www.royalroad.com/home,728,0,0
+1757440271372,728,home page-0,302,Found,Thread Group 1-20,,true,,621,405,50,50,https://www.royalroad.com/,728,0,0
+1757440272100,196,home page-1,200,OK,Thread Group 1-20,text,true,,166380,409,50,50,https://www.royalroad.com/home,163,0,0
+1757440272072,251,home page,429,Too Many Requests,Thread Group 1-22,,false,Response was null,1221,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440272072,126,home page-0,302,Found,Thread Group 1-22,,true,,611,405,50,50,https://www.royalroad.com/,126,0,0
+1757440272200,123,home page-1,429,Too Many Requests,Thread Group 1-22,,false,,610,409,50,50,https://www.royalroad.com/home,123,0,0
+1757440272087,236,clicking mother of learning,200,OK,Thread Group 1-44,text,true,,243699,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,201,0,0
+1757440272065,348,home page,200,OK,Thread Group 1-24,text,true,,167072,812,50,50,https://www.royalroad.com/home,127,0,0
+1757440272065,127,home page-0,302,Found,Thread Group 1-24,,true,,617,404,50,50,https://www.royalroad.com/,127,0,0
+1757440272193,220,home page-1,200,OK,Thread Group 1-24,text,true,,166455,408,50,50,https://www.royalroad.com/home,152,0,0
+1757440272383,297,home page,200,OK,Thread Group 1-25,text,true,,167357,814,50,50,https://www.royalroad.com/home,128,0,0
+1757440272383,128,home page-0,302,Found,Thread Group 1-25,,true,,613,405,50,50,https://www.royalroad.com/,128,0,0
+1757440272511,169,home page-1,200,OK,Thread Group 1-25,text,true,,166744,409,50,50,https://www.royalroad.com/home,151,0,0
+1757440272611,123,search,429,Too Many Requests,Thread Group 1-4,,false,Response was null,606,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,123,0,0
+1757440272622,149,search,200,OK,Thread Group 1-2,text,true,,114617,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,136,0,0
+1757440272856,124,home page,429,Too Many Requests,Thread Group 1-26,,false,Response was null,608,405,50,50,https://www.royalroad.com/,124,0,0
+1757440272911,124,search,429,Too Many Requests,Thread Group 1-5,,false,Response was null,608,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,124,0,0
+1757440272919,172,search,200,OK,Thread Group 1-3,text,true,,114638,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,162,0,0
+1757440272994,125,clicking mother of learning,429,Too Many Requests,Thread Group 1-50,,false,Response was null,606,234,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,125,0,0
+1757440273008,130,clicking mother of learning,429,Too Many Requests,Thread Group 1-49,,false,Response was null,612,234,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,130,0,0
+1757440272874,269,clicking mother of learning,200,OK,Thread Group 1-48,text,true,,243710,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,219,0,0
+1757440272745,405,clicking mother of learning,200,OK,Thread Group 1-46,text,true,,243709,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,348,0,0
+1757440272117,1123,clicking mother of learning,200,OK,Thread Group 1-42,text,true,,243697,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,1084,0,0
+1757440271305,1967,home page,200,OK,Thread Group 1-18,text,true,,167363,814,50,50,https://www.royalroad.com/home,795,0,0
+1757440271305,795,home page-0,302,Found,Thread Group 1-18,,true,,619,405,50,50,https://www.royalroad.com/,795,0,0
+1757440272100,1172,home page-1,200,OK,Thread Group 1-18,text,true,,166744,409,50,50,https://www.royalroad.com/home,1075,0,0
+1757440273132,163,search,200,OK,Thread Group 1-6,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,144,0,0
+1757440273302,254,search,200,OK,Thread Group 1-8,text,true,,114631,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,145,0,0
+1757440273262,400,clicking mother of learning,200,OK,Thread Group 1-47,text,true,,243711,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,299,0,0
+1757440273262,443,home page,200,OK,Thread Group 1-28,text,true,,166884,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440273262,126,home page-0,302,Found,Thread Group 1-28,,true,,613,406,50,50,https://www.royalroad.com/,126,0,0
+1757440273388,317,home page-1,200,OK,Thread Group 1-28,text,true,,166271,410,50,50,https://www.royalroad.com/home,278,0,0
+1757440273266,471,home page,200,OK,Thread Group 1-27,text,true,,166990,814,50,50,https://www.royalroad.com/home,125,0,0
+1757440273266,125,home page-0,302,Found,Thread Group 1-27,,true,,613,405,50,50,https://www.royalroad.com/,125,0,0
+1757440273392,345,home page-1,200,OK,Thread Group 1-27,text,true,,166377,409,50,50,https://www.royalroad.com/home,272,0,0
+1757440273293,509,home page,200,OK,Thread Group 1-30,text,true,,167752,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440273293,126,home page-0,302,Found,Thread Group 1-30,,true,,621,406,50,50,https://www.royalroad.com/,126,0,0
+1757440273420,382,home page-1,200,OK,Thread Group 1-30,text,true,,167131,410,50,50,https://www.royalroad.com/home,303,0,0
+1757440273461,736,search,200,OK,Thread Group 1-7,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,724,0,0
+1757440273925,308,home page,200,OK,Thread Group 1-29,text,true,,167078,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440273925,126,home page-0,302,Found,Thread Group 1-29,,true,,615,406,50,50,https://www.royalroad.com/,126,0,0
+1757440274052,181,home page-1,200,OK,Thread Group 1-29,text,true,,166463,410,50,50,https://www.royalroad.com/home,158,0,0
+1757440274013,287,search,200,OK,Thread Group 1-1,text,true,,114625,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,231,0,0
+1757440274129,190,search,200,OK,Thread Group 1-10,text,true,,114626,466,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,162,0,0
+1757440274149,179,search,200,OK,Thread Group 1-9,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,154,0,0
+1757440274210,132,home page,429,Too Many Requests,Thread Group 1-31,,false,Response was null,612,406,50,50,https://www.royalroad.com/,132,0,0
+1757440273946,419,home page,200,OK,Thread Group 1-34,text,true,,167259,408,50,50,https://www.royalroad.com/home,226,0,0
+1757440273946,226,home page-0,302,Found,Thread Group 1-34,,true,,617,202,50,50,https://www.royalroad.com/,226,0,0
+1757440274172,193,home page-1,200,OK,Thread Group 1-34,text,true,,166642,206,50,50,https://www.royalroad.com/home,158,0,0
+1757440274189,249,home page,429,Too Many Requests,Thread Group 1-32,,false,Response was null,1219,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440274189,126,home page-0,302,Found,Thread Group 1-32,,true,,609,406,50,50,https://www.royalroad.com/,126,0,0
+1757440274315,123,home page-1,429,Too Many Requests,Thread Group 1-32,,false,,610,410,50,50,https://www.royalroad.com/home,123,0,0
+1757440274379,144,search,200,OK,Thread Group 1-14,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,134,0,0
+1757440274272,311,home page,200,OK,Thread Group 1-35,text,true,,166909,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440274272,126,home page-0,302,Found,Thread Group 1-35,,true,,611,406,50,50,https://www.royalroad.com/,126,0,0
+1757440274398,185,home page-1,200,OK,Thread Group 1-35,text,true,,166298,410,50,50,https://www.royalroad.com/home,170,0,0
+1757440274832,318,home page,200,OK,Thread Group 1-38,text,true,,166972,814,50,50,https://www.royalroad.com/home,124,0,0
+1757440274832,124,home page-0,302,Found,Thread Group 1-38,,true,,623,405,50,50,https://www.royalroad.com/,124,0,0
+1757440274956,194,home page-1,200,OK,Thread Group 1-38,text,true,,166349,409,50,50,https://www.royalroad.com/home,161,0,0
+1757440275004,153,search,200,OK,Thread Group 1-15,text,true,,114622,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440274807,397,home page,200,OK,Thread Group 1-36,text,true,,167043,816,50,50,https://www.royalroad.com/home,219,0,0
+1757440274807,219,home page-0,302,Found,Thread Group 1-36,,true,,615,406,50,50,https://www.royalroad.com/,219,0,0
+1757440275026,178,home page-1,200,OK,Thread Group 1-36,text,true,,166428,410,50,50,https://www.royalroad.com/home,157,0,0
+1757440274080,1258,home page,200,OK,Thread Group 1-33,text,true,,167495,794,50,50,https://www.royalroad.com/home,125,0,0
+1757440274080,125,home page-0,302,Found,Thread Group 1-33,,true,,623,395,50,50,https://www.royalroad.com/,125,0,0
+1757440274205,1133,home page-1,200,OK,Thread Group 1-33,text,true,,166872,399,50,50,https://www.royalroad.com/home,1091,0,0
+1757440275173,174,search,200,OK,Thread Group 1-17,text,true,,114628,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440275184,167,search,200,OK,Thread Group 1-16,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440274202,1156,search,200,OK,Thread Group 1-11,text,true,,114628,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,1086,0,0
+1757440275105,293,search,200,OK,Thread Group 1-12,text,true,,114609,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,247,0,0
+1757440275243,160,search,200,OK,Thread Group 1-13,text,true,,114613,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,146,0,0
+1757440275382,637,home page,200,OK,Thread Group 1-40,text,true,,166958,816,50,50,https://www.royalroad.com/home,349,0,0
+1757440275382,349,home page-0,302,Found,Thread Group 1-40,,true,,619,406,50,50,https://www.royalroad.com/,349,0,0
+1757440275731,288,home page-1,200,OK,Thread Group 1-40,text,true,,166339,410,50,50,https://www.royalroad.com/home,157,0,0
+1757440275528,497,search,200,OK,Thread Group 1-19,text,true,,114633,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,363,0,0
+1757440275105,1105,home page,200,OK,Thread Group 1-37,text,true,,167386,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440275105,126,home page-0,302,Found,Thread Group 1-37,,true,,615,405,50,50,https://www.royalroad.com/,126,0,0
+1757440275232,978,home page-1,200,OK,Thread Group 1-37,text,true,,166771,409,50,50,https://www.royalroad.com/home,922,0,0
+1757440275916,398,home page,200,OK,Thread Group 1-41,text,true,,167003,816,50,50,https://www.royalroad.com/home,208,0,0
+1757440275916,208,home page-0,302,Found,Thread Group 1-41,,true,,613,406,50,50,https://www.royalroad.com/,208,0,0
+1757440276125,189,home page-1,200,OK,Thread Group 1-41,text,true,,166390,410,50,50,https://www.royalroad.com/home,153,0,0
+1757440276154,238,search,200,OK,Thread Group 1-21,text,true,,114627,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,137,0,0
+1757440276127,316,home page,200,OK,Thread Group 1-43,text,true,,166588,816,50,50,https://www.royalroad.com/home,125,0,0
+1757440276127,125,home page-0,302,Found,Thread Group 1-43,,true,,611,406,50,50,https://www.royalroad.com/,125,0,0
+1757440276252,191,home page-1,200,OK,Thread Group 1-43,text,true,,165977,410,50,50,https://www.royalroad.com/home,152,0,0
+1757440276299,171,search,200,OK,Thread Group 1-20,text,true,,114644,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,161,0,0
+1757440276326,175,search,200,OK,Thread Group 1-22,text,true,,114631,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,156,0,0
+1757440276416,150,search,200,OK,Thread Group 1-24,text,true,,114617,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440276106,569,home page,200,OK,Thread Group 1-45,text,true,,167218,406,50,50,https://www.royalroad.com/home,330,0,0
+1757440276106,330,home page-0,302,Found,Thread Group 1-45,,true,,613,201,50,50,https://www.royalroad.com/,330,0,0
+1757440276436,239,home page-1,200,OK,Thread Group 1-45,text,true,,166605,205,50,50,https://www.royalroad.com/home,175,0,0
+1757440276682,160,search,200,OK,Thread Group 1-25,text,true,,114629,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,146,0,0
+1757440276776,234,clicking mother of learning,200,OK,Thread Group 1-2,text,true,,243697,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,208,0,0
+1757440276985,125,search,429,Too Many Requests,Thread Group 1-26,,false,Response was null,616,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,125,0,0
+1757440276291,864,search,200,OK,Thread Group 1-23,text,true,,114620,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,853,0,0
+1757440277038,132,clicking mother of learning,429,Too Many Requests,Thread Group 1-5,,false,Response was null,610,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,132,0,0
+1757440276036,1159,home page,200,OK,Thread Group 1-39,text,true,,166942,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440276036,126,home page-0,302,Found,Thread Group 1-39,,true,,613,406,50,50,https://www.royalroad.com/,126,0,0
+1757440276163,1032,home page-1,200,OK,Thread Group 1-39,text,true,,166329,410,50,50,https://www.royalroad.com/home,998,0,0
+1757440277125,125,home page,429,Too Many Requests,Thread Group 1-50,,false,Response was null,608,202,50,50,https://www.royalroad.com/,125,0,0
+1757440277142,124,home page,429,Too Many Requests,Thread Group 1-49,,false,Response was null,608,202,50,50,https://www.royalroad.com/,124,0,0
+1757440277097,222,clicking mother of learning,200,OK,Thread Group 1-3,text,true,,243708,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,200,0,0
+1757440277243,123,home page,429,Too Many Requests,Thread Group 1-42,,false,Response was null,614,406,50,50,https://www.royalroad.com/,123,0,0
+1757440277276,126,search,429,Too Many Requests,Thread Group 1-18,,false,Response was null,610,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,126,0,0
+1757440277150,332,home page,200,OK,Thread Group 1-48,text,true,,166662,816,50,50,https://www.royalroad.com/home,125,0,0
+1757440277150,125,home page-0,302,Found,Thread Group 1-48,,true,,617,406,50,50,https://www.royalroad.com/,125,0,0
+1757440277275,207,home page-1,200,OK,Thread Group 1-48,text,true,,166045,410,50,50,https://www.royalroad.com/home,156,0,0
+1757440276329,1253,home page,200,OK,Thread Group 1-44,text,true,,166969,816,50,50,https://www.royalroad.com/home,131,0,0
+1757440276329,131,home page-0,302,Found,Thread Group 1-44,,true,,611,406,50,50,https://www.royalroad.com/,131,0,0
+1757440276460,1122,home page-1,200,OK,Thread Group 1-44,text,true,,166358,410,50,50,https://www.royalroad.com/home,1100,0,0
+1757440276737,908,clicking mother of learning,200,OK,Thread Group 1-4,text,true,,243706,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,868,0,0
+1757440277562,125,clicking mother of learning,429,Too Many Requests,Thread Group 1-8,,false,Response was null,606,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,125,0,0
+1757440277711,150,search,200,OK,Thread Group 1-28,text,true,,114627,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,138,0,0
+1757440277744,174,search,200,OK,Thread Group 1-27,text,true,,114627,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,135,0,0
+1757440277670,289,home page,200,OK,Thread Group 1-47,text,true,,167343,816,50,50,https://www.royalroad.com/home,125,0,0
+1757440277670,125,home page-0,302,Found,Thread Group 1-47,,true,,611,406,50,50,https://www.royalroad.com/,125,0,0
+1757440277795,164,home page-1,200,OK,Thread Group 1-47,text,true,,166732,410,50,50,https://www.royalroad.com/home,149,0,0
+1757440277806,215,search,200,OK,Thread Group 1-30,text,true,,114626,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,153,0,0
+1757440277157,1156,home page,200,OK,Thread Group 1-46,text,true,,167340,816,50,50,https://www.royalroad.com/home,128,0,0
+1757440277157,128,home page-0,302,Found,Thread Group 1-46,,true,,617,406,50,50,https://www.royalroad.com/,128,0,0
+1757440277285,1028,home page-1,200,OK,Thread Group 1-46,text,true,,166723,410,50,50,https://www.royalroad.com/home,975,0,0
+1757440277298,1034,clicking mother of learning,200,OK,Thread Group 1-6,text,true,,243712,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,997,0,0
+1757440278237,196,search,200,OK,Thread Group 1-29,text,true,,114623,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440278204,232,clicking mother of learning,200,OK,Thread Group 1-7,text,true,,243708,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,202,0,0
+1757440278372,168,search,200,OK,Thread Group 1-34,text,true,,114628,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440278322,221,clicking mother of learning,200,OK,Thread Group 1-10,text,true,,243702,435,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,210,0,0
+1757440278348,198,search,200,OK,Thread Group 1-31,text,true,,114619,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,137,0,0
+1757440278443,146,search,200,OK,Thread Group 1-32,text,true,,114621,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,137,0,0
+1757440278330,331,clicking mother of learning,200,OK,Thread Group 1-9,text,true,,243706,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,275,0,0
+1757440278306,361,clicking mother of learning,200,OK,Thread Group 1-1,text,true,,243717,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,302,0,0
+1757440278588,150,search,200,OK,Thread Group 1-35,text,true,,114625,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,137,0,0
+1757440278527,237,clicking mother of learning,200,OK,Thread Group 1-14,text,true,,243710,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,211,0,0
+1757440279156,261,search,200,OK,Thread Group 1-38,text,true,,114628,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440279211,212,search,200,OK,Thread Group 1-36,text,true,,114615,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,202,0,0
+1757440279161,387,clicking mother of learning,200,OK,Thread Group 1-15,text,true,,243712,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,357,0,0
+1757440279346,214,search,200,OK,Thread Group 1-33,text,true,,114611,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,176,0,0
+1757440279356,337,clicking mother of learning,200,OK,Thread Group 1-16,text,true,,243720,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,191,0,0
+1757440279353,345,clicking mother of learning,200,OK,Thread Group 1-17,text,true,,243712,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,297,0,0
+1757440279405,324,clicking mother of learning,200,OK,Thread Group 1-12,text,true,,243706,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,252,0,0
+1757440279408,353,clicking mother of learning,200,OK,Thread Group 1-13,text,true,,243718,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,264,0,0
+1757440279364,411,clicking mother of learning,200,OK,Thread Group 1-11,text,true,,243710,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,379,0,0
+1757440280026,317,search,200,OK,Thread Group 1-40,text,true,,114629,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,202,0,0
+1757440280031,417,clicking mother of learning,200,OK,Thread Group 1-19,text,true,,243714,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,305,0,0
+1757440280321,153,search,200,OK,Thread Group 1-41,text,true,,114615,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,145,0,0
+1757440280217,262,search,200,OK,Thread Group 1-37,text,true,,114627,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,232,0,0
+1757440280399,335,clicking mother of learning,200,OK,Thread Group 1-21,text,true,,243707,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,188,0,0
+1757440280450,376,search,200,OK,Thread Group 1-43,text,true,,114628,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,258,0,0
+1757440280474,363,clicking mother of learning,200,OK,Thread Group 1-20,text,true,,243707,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,332,0,0
+1757440280682,280,search,200,OK,Thread Group 1-45,text,true,,114618,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,264,0,0
+1757440280572,393,clicking mother of learning,200,OK,Thread Group 1-24,text,true,,243704,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,354,0,0
+1757440280507,474,clicking mother of learning,200,OK,Thread Group 1-22,text,true,,243712,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,298,0,0
+1757440280848,230,clicking mother of learning,200,OK,Thread Group 1-25,text,true,,243707,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,203,0,0
+1757440281014,289,home page,200,OK,Thread Group 1-2,text,true,,167426,814,50,50,https://www.royalroad.com/home,128,0,0
+1757440281014,128,home page-0,302,Found,Thread Group 1-2,,true,,617,405,50,50,https://www.royalroad.com/,128,0,0
+1757440281143,160,home page-1,200,OK,Thread Group 1-2,text,true,,166809,409,50,50,https://www.royalroad.com/home,140,0,0
+1757440281116,262,clicking mother of learning,200,OK,Thread Group 1-26,text,true,,243714,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,196,0,0
+1757440281157,222,clicking mother of learning,200,OK,Thread Group 1-23,text,true,,243737,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,209,0,0
+1757440281202,187,search,200,OK,Thread Group 1-39,text,true,,114621,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,138,0,0
+1757440281271,167,search,200,OK,Thread Group 1-49,text,true,,114623,265,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,132,0,0
+1757440281256,198,search,200,OK,Thread Group 1-50,text,true,,83530,265,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,191,0,0
+1757440281407,125,clicking mother of learning,429,Too Many Requests,Thread Group 1-18,,false,Response was null,608,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,125,0,0
+1757440281488,158,search,200,OK,Thread Group 1-48,text,true,,114620,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,140,0,0
+1757440281372,303,search,200,OK,Thread Group 1-42,text,true,,114628,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,275,0,0
+1757440281176,510,home page,200,OK,Thread Group 1-5,text,true,,167055,812,50,50,https://www.royalroad.com/home,125,0,0
+1757440281176,125,home page-0,302,Found,Thread Group 1-5,,true,,617,404,50,50,https://www.royalroad.com/,125,0,0
+1757440281301,385,home page-1,200,OK,Thread Group 1-5,text,true,,166438,408,50,50,https://www.royalroad.com/home,360,0,0
+1757440281589,163,search,200,OK,Thread Group 1-44,text,true,,114629,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,141,0,0
+1757440281321,431,home page,200,OK,Thread Group 1-3,text,true,,167357,814,50,50,https://www.royalroad.com/home,252,0,0
+1757440281321,252,home page-0,302,Found,Thread Group 1-3,,true,,615,405,50,50,https://www.royalroad.com/,252,0,0
+1757440281573,179,home page-1,200,OK,Thread Group 1-3,text,true,,166742,409,50,50,https://www.royalroad.com/home,151,0,0
+1757440281650,332,home page,200,OK,Thread Group 1-4,text,true,,167016,814,50,50,https://www.royalroad.com/home,125,0,0
+1757440281650,125,home page-0,302,Found,Thread Group 1-4,,true,,617,405,50,50,https://www.royalroad.com/,125,0,0
+1757440281775,207,home page-1,200,OK,Thread Group 1-4,text,true,,166399,409,50,50,https://www.royalroad.com/home,162,0,0
+1757440281689,329,home page,200,OK,Thread Group 1-8,text,true,,166932,814,50,50,https://www.royalroad.com/home,125,0,0
+1757440281689,125,home page-0,302,Found,Thread Group 1-8,,true,,617,405,50,50,https://www.royalroad.com/,125,0,0
+1757440281814,204,home page-1,200,OK,Thread Group 1-8,text,true,,166315,409,50,50,https://www.royalroad.com/home,158,0,0
+1757440281863,224,clicking mother of learning,200,OK,Thread Group 1-28,text,true,,243706,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,198,0,0
+1757440281920,269,clicking mother of learning,200,OK,Thread Group 1-27,text,true,,243716,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,205,0,0
+1757440282319,236,search,200,OK,Thread Group 1-46,text,true,,114628,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,205,0,0
+1757440281967,709,search,200,OK,Thread Group 1-47,text,true,,114636,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,700,0,0
+1757440282339,351,home page,200,OK,Thread Group 1-6,text,true,,167309,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440282339,126,home page-0,302,Found,Thread Group 1-6,,true,,615,405,50,50,https://www.royalroad.com/,126,0,0
+1757440282466,224,home page-1,200,OK,Thread Group 1-6,text,true,,166694,409,50,50,https://www.royalroad.com/home,170,0,0
+1757440282439,284,clicking mother of learning,200,OK,Thread Group 1-29,text,true,,243699,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,215,0,0
+1757440282440,299,home page,200,OK,Thread Group 1-7,text,true,,167404,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440282440,126,home page-0,302,Found,Thread Group 1-7,,true,,613,405,50,50,https://www.royalroad.com/,126,0,0
+1757440282566,173,home page-1,200,OK,Thread Group 1-7,text,true,,166791,409,50,50,https://www.royalroad.com/home,153,0,0
+1757440282545,260,clicking mother of learning,200,OK,Thread Group 1-34,text,true,,243716,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,208,0,0
+1757440282550,259,clicking mother of learning,200,OK,Thread Group 1-31,text,true,,243710,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,216,0,0
+1757440282595,238,clicking mother of learning,200,OK,Thread Group 1-32,text,true,,243718,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,210,0,0
+1757440282026,817,clicking mother of learning,200,OK,Thread Group 1-30,text,true,,243711,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,703,0,0
+1757440282770,252,home page,429,Too Many Requests,Thread Group 1-14,,false,Response was null,1215,814,50,50,https://www.royalroad.com/home,127,0,0
+1757440282770,127,home page-0,302,Found,Thread Group 1-14,,true,,611,405,50,50,https://www.royalroad.com/,127,0,0
+1757440282897,125,home page-1,429,Too Many Requests,Thread Group 1-14,,false,,604,409,50,50,https://www.royalroad.com/home,125,0,0
+1757440282549,924,home page,200,OK,Thread Group 1-10,text,true,,167320,810,50,50,https://www.royalroad.com/home,127,0,0
+1757440282549,127,home page-0,302,Found,Thread Group 1-10,,true,,621,403,50,50,https://www.royalroad.com/,127,0,0
+1757440282677,796,home page-1,200,OK,Thread Group 1-10,text,true,,166699,407,50,50,https://www.royalroad.com/home,780,0,0
+1757440282744,779,clicking mother of learning,200,OK,Thread Group 1-35,text,true,,243724,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,751,0,0
+1757440283423,126,clicking mother of learning,429,Too Many Requests,Thread Group 1-38,,false,Response was null,608,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,126,0,0
+1757440283428,244,clicking mother of learning,200,OK,Thread Group 1-36,text,true,,243708,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,219,0,0
+1757440282668,1128,home page,200,OK,Thread Group 1-9,text,true,,167364,814,50,50,https://www.royalroad.com/home,133,0,0
+1757440282668,133,home page-0,302,Found,Thread Group 1-9,,true,,621,405,50,50,https://www.royalroad.com/,133,0,0
+1757440282802,994,home page-1,200,OK,Thread Group 1-9,text,true,,166743,409,50,50,https://www.royalroad.com/home,964,0,0
+1757440282673,1157,home page,200,OK,Thread Group 1-1,text,true,,167259,814,50,50,https://www.royalroad.com/home,128,0,0
+1757440282673,128,home page-0,302,Found,Thread Group 1-1,,true,,613,405,50,50,https://www.royalroad.com/,128,0,0
+1757440282802,1028,home page-1,200,OK,Thread Group 1-1,text,true,,166646,409,50,50,https://www.royalroad.com/home,958,0,0
+1757440283554,307,home page,200,OK,Thread Group 1-15,text,true,,167018,814,50,50,https://www.royalroad.com/home,128,0,0
+1757440283566,294,clicking mother of learning,200,OK,Thread Group 1-33,text,true,,243710,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,221,0,0
+1757440283554,128,home page-0,302,Found,Thread Group 1-15,,true,,617,405,50,50,https://www.royalroad.com/,128,0,0
+1757440283682,179,home page-1,200,OK,Thread Group 1-15,text,true,,166401,409,50,50,https://www.royalroad.com/home,161,0,0
+1757440283699,318,home page,200,OK,Thread Group 1-16,text,true,,166999,814,50,50,https://www.royalroad.com/home,149,0,0
+1757440283699,149,home page-0,302,Found,Thread Group 1-16,,true,,613,405,50,50,https://www.royalroad.com/,149,0,0
+1757440283849,168,home page-1,200,OK,Thread Group 1-16,text,true,,166386,409,50,50,https://www.royalroad.com/home,145,0,0
+1757440283737,332,home page,200,OK,Thread Group 1-12,text,true,,166990,814,50,50,https://www.royalroad.com/home,124,0,0
+1757440283737,124,home page-0,302,Found,Thread Group 1-12,,true,,615,405,50,50,https://www.royalroad.com/,124,0,0
+1757440283861,208,home page-1,200,OK,Thread Group 1-12,text,true,,166375,409,50,50,https://www.royalroad.com/home,156,0,0
+1757440283782,297,home page,200,OK,Thread Group 1-11,text,true,,166914,812,50,50,https://www.royalroad.com/home,124,0,0
+1757440283782,124,home page-0,302,Found,Thread Group 1-11,,true,,617,404,50,50,https://www.royalroad.com/,124,0,0
+1757440283906,173,home page-1,200,OK,Thread Group 1-11,text,true,,166297,408,50,50,https://www.royalroad.com/home,153,0,0
+1757440284455,134,home page,429,Too Many Requests,Thread Group 1-19,,false,Response was null,612,405,50,50,https://www.royalroad.com/,134,0,0
+1757440283705,916,home page,200,OK,Thread Group 1-17,text,true,,167761,814,50,50,https://www.royalroad.com/home,720,0,0
+1757440283705,720,home page-0,302,Found,Thread Group 1-17,,true,,621,405,50,50,https://www.royalroad.com/,720,0,0
+1757440284426,195,home page-1,200,OK,Thread Group 1-17,text,true,,167140,409,50,50,https://www.royalroad.com/home,154,0,0
+1757440284481,247,clicking mother of learning,200,OK,Thread Group 1-41,text,true,,243732,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,212,0,0
+1757440284485,277,clicking mother of learning,200,OK,Thread Group 1-37,text,true,,243715,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,209,0,0
+1757440283767,1116,home page,200,OK,Thread Group 1-13,text,true,,167302,814,50,50,https://www.royalroad.com/home,124,0,0
+1757440283767,124,home page-0,302,Found,Thread Group 1-13,,true,,617,405,50,50,https://www.royalroad.com/,124,0,0
+1757440283891,992,home page-1,200,OK,Thread Group 1-13,text,true,,166685,409,50,50,https://www.royalroad.com/home,972,0,0
+1757440284350,594,clicking mother of learning,200,OK,Thread Group 1-40,text,true,,243705,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,557,0,0
+1757440284832,247,clicking mother of learning,200,OK,Thread Group 1-43,text,true,,243697,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,195,0,0
+1757440284844,289,home page,200,OK,Thread Group 1-20,text,true,,167035,814,50,50,https://www.royalroad.com/home,125,0,0
+1757440284844,125,home page-0,302,Found,Thread Group 1-20,,true,,621,405,50,50,https://www.royalroad.com/,125,0,0
+1757440284970,163,home page-1,200,OK,Thread Group 1-20,text,true,,166414,409,50,50,https://www.royalroad.com/home,144,0,0
+1757440284966,226,clicking mother of learning,200,OK,Thread Group 1-45,text,true,,243709,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,189,0,0
+1757440284973,303,home page,200,OK,Thread Group 1-24,text,true,,166594,812,50,50,https://www.royalroad.com/home,124,0,0
+1757440284973,124,home page-0,302,Found,Thread Group 1-24,,true,,617,404,50,50,https://www.royalroad.com/,124,0,0
+1757440285097,179,home page-1,200,OK,Thread Group 1-24,text,true,,165977,408,50,50,https://www.royalroad.com/home,159,0,0
+1757440285083,287,home page,200,OK,Thread Group 1-25,text,true,,166980,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440285083,126,home page-0,302,Found,Thread Group 1-25,,true,,615,405,50,50,https://www.royalroad.com/,126,0,0
+1757440285209,161,home page-1,200,OK,Thread Group 1-25,text,true,,166365,409,50,50,https://www.royalroad.com/home,144,0,0
+1757440284740,741,home page,200,OK,Thread Group 1-21,text,true,,166860,814,50,50,https://www.royalroad.com/home,129,0,0
+1757440284740,129,home page-0,302,Found,Thread Group 1-21,,true,,613,405,50,50,https://www.royalroad.com/,129,0,0
+1757440284869,612,home page-1,200,OK,Thread Group 1-21,text,true,,166247,409,50,50,https://www.royalroad.com/home,591,0,0
+1757440285444,126,clicking mother of learning,429,Too Many Requests,Thread Group 1-49,,false,Response was null,612,234,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,126,0,0
+1757440285459,125,clicking mother of learning,429,Too Many Requests,Thread Group 1-50,,false,Response was null,612,234,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,125,0,0
+1757440285394,264,clicking mother of learning,200,OK,Thread Group 1-39,text,true,,243707,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,201,0,0
+1757440285539,233,home page,429,Too Many Requests,Thread Group 1-18,,false,Response was null,608,405,50,50,https://www.royalroad.com/,233,0,0
+1757440285385,395,home page,200,OK,Thread Group 1-23,text,true,,167396,814,50,50,https://www.royalroad.com/home,127,0,0
+1757440285385,127,home page-0,302,Found,Thread Group 1-23,,true,,613,405,50,50,https://www.royalroad.com/,127,0,0
+1757440285513,267,home page-1,200,OK,Thread Group 1-23,text,true,,166783,409,50,50,https://www.royalroad.com/home,152,0,0
+1757440285681,125,clicking mother of learning,429,Too Many Requests,Thread Group 1-42,,false,Response was null,606,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,125,0,0
+1757440285692,126,search,429,Too Many Requests,Thread Group 1-5,,false,Response was null,606,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,126,0,0
+1757440285310,549,search,200,OK,Thread Group 1-2,text,true,,114615,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,534,0,0
+1757440285759,170,clicking mother of learning,429,Too Many Requests,Thread Group 1-44,,false,Response was null,606,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,170,0,0
+1757440285652,278,clicking mother of learning,200,OK,Thread Group 1-48,text,true,,243716,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,198,0,0
+1757440285759,207,search,200,OK,Thread Group 1-3,text,true,,114631,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,171,0,0
+1757440284988,1135,home page,200,OK,Thread Group 1-22,text,true,,167738,814,50,50,https://www.royalroad.com/home,950,0,0
+1757440284988,950,home page-0,302,Found,Thread Group 1-22,,true,,619,405,50,50,https://www.royalroad.com/,950,0,0
+1757440285938,185,home page-1,200,OK,Thread Group 1-22,text,true,,167119,409,50,50,https://www.royalroad.com/home,174,0,0
+1757440285385,755,home page,200,OK,Thread Group 1-26,text,true,,166529,814,50,50,https://www.royalroad.com/home,553,0,0
+1757440285385,553,home page-0,302,Found,Thread Group 1-26,,true,,615,405,50,50,https://www.royalroad.com/,553,0,0
+1757440285938,202,home page-1,200,OK,Thread Group 1-26,text,true,,165914,409,50,50,https://www.royalroad.com/home,156,0,0
+1757440285989,211,search,200,OK,Thread Group 1-4,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,199,0,0
+1757440286094,288,home page,200,OK,Thread Group 1-28,text,true,,167417,816,50,50,https://www.royalroad.com/home,130,0,0
+1757440286094,130,home page-0,302,Found,Thread Group 1-28,,true,,615,406,50,50,https://www.royalroad.com/,130,0,0
+1757440286224,158,home page-1,200,OK,Thread Group 1-28,text,true,,166802,410,50,50,https://www.royalroad.com/home,141,0,0
+1757440286025,554,search,200,OK,Thread Group 1-8,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,519,0,0
+1757440286197,665,home page,200,OK,Thread Group 1-27,text,true,,167426,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440286197,126,home page-0,302,Found,Thread Group 1-27,,true,,613,405,50,50,https://www.royalroad.com/,126,0,0
+1757440286324,538,home page-1,200,OK,Thread Group 1-27,text,true,,166813,409,50,50,https://www.royalroad.com/home,499,0,0
+1757440286696,169,search,200,OK,Thread Group 1-6,text,true,,114627,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,154,0,0
+1757440286562,312,clicking mother of learning,200,OK,Thread Group 1-46,text,true,,243726,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,243,0,0
+1757440286745,176,search,200,OK,Thread Group 1-7,text,true,,114618,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,164,0,0
+1757440286839,253,home page,429,Too Many Requests,Thread Group 1-32,,false,Response was null,1227,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440286839,126,home page-0,302,Found,Thread Group 1-32,,true,,617,406,50,50,https://www.royalroad.com/,126,0,0
+1757440286965,127,home page-1,429,Too Many Requests,Thread Group 1-32,,false,,610,410,50,50,https://www.royalroad.com/home,127,0,0
+1757440286729,375,home page,200,OK,Thread Group 1-29,text,true,,166649,816,50,50,https://www.royalroad.com/home,133,0,0
+1757440286729,133,home page-0,302,Found,Thread Group 1-29,,true,,613,406,50,50,https://www.royalroad.com/,133,0,0
+1757440286862,242,home page-1,200,OK,Thread Group 1-29,text,true,,166036,410,50,50,https://www.royalroad.com/home,201,0,0
+1757440286681,454,clicking mother of learning,200,OK,Thread Group 1-47,text,true,,243722,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,431,0,0
+1757440287024,210,search,200,OK,Thread Group 1-14,text,true,,114613,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,201,0,0
+1757440286849,410,home page,200,OK,Thread Group 1-30,text,true,,166982,816,50,50,https://www.royalroad.com/home,189,0,0
+1757440286849,189,home page-0,302,Found,Thread Group 1-30,,true,,621,406,50,50,https://www.royalroad.com/,189,0,0
+1757440287038,221,home page-1,200,OK,Thread Group 1-30,text,true,,166361,410,50,50,https://www.royalroad.com/home,163,0,0
+1757440287479,177,search,200,OK,Thread Group 1-10,text,true,,114632,466,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,168,0,0
+1757440287530,315,home page,200,OK,Thread Group 1-35,text,true,,166918,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440287530,126,home page-0,302,Found,Thread Group 1-35,,true,,615,406,50,50,https://www.royalroad.com/,126,0,0
+1757440287657,188,home page-1,200,OK,Thread Group 1-35,text,true,,166303,410,50,50,https://www.royalroad.com/home,171,0,0
+1757440286811,1134,home page,200,OK,Thread Group 1-31,text,true,,167076,816,50,50,https://www.royalroad.com/home,124,0,0
+1757440286811,1134,home page,200,OK,Thread Group 1-34,text,true,,167740,816,50,50,https://www.royalroad.com/home,124,0,0
+1757440286811,124,home page-0,302,Found,Thread Group 1-31,,true,,617,406,50,50,https://www.royalroad.com/,124,0,0
+1757440286811,124,home page-0,302,Found,Thread Group 1-34,,true,,613,406,50,50,https://www.royalroad.com/,124,0,0
+1757440286936,1009,home page-1,200,OK,Thread Group 1-31,text,true,,166459,410,50,50,https://www.royalroad.com/home,979,0,0
+1757440286936,1009,home page-1,200,OK,Thread Group 1-34,text,true,,167127,410,50,50,https://www.royalroad.com/home,985,0,0
+1757440287837,125,search,429,Too Many Requests,Thread Group 1-1,,false,Response was null,614,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,125,0,0
+1757440287678,303,home page,200,OK,Thread Group 1-36,text,true,,167435,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440287678,126,home page-0,302,Found,Thread Group 1-36,,true,,617,406,50,50,https://www.royalroad.com/,126,0,0
+1757440287805,176,home page-1,200,OK,Thread Group 1-36,text,true,,166818,410,50,50,https://www.royalroad.com/home,157,0,0
+1757440288023,160,search,200,OK,Thread Group 1-16,text,true,,114622,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,140,0,0
+1757440287555,639,home page,200,OK,Thread Group 1-38,text,true,,167365,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440287555,126,home page-0,302,Found,Thread Group 1-38,,true,,621,405,50,50,https://www.royalroad.com/,126,0,0
+1757440287681,513,home page-1,200,OK,Thread Group 1-38,text,true,,166744,409,50,50,https://www.royalroad.com/home,492,0,0
+1757440287868,336,home page,200,OK,Thread Group 1-33,text,true,,166976,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440287868,126,home page-0,302,Found,Thread Group 1-33,,true,,613,406,50,50,https://www.royalroad.com/,126,0,0
+1757440287994,210,home page-1,200,OK,Thread Group 1-33,text,true,,166363,410,50,50,https://www.royalroad.com/home,169,0,0
+1757440287802,417,search,200,OK,Thread Group 1-9,text,true,,114613,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,350,0,0
+1757440288073,170,search,200,OK,Thread Group 1-12,text,true,,114611,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,140,0,0
+1757440288595,162,search,200,OK,Thread Group 1-19,text,true,,114625,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440287868,889,search,200,OK,Thread Group 1-15,text,true,,114638,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,874,0,0
+1757440288628,157,search,200,OK,Thread Group 1-17,text,true,,114623,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440288085,808,search,200,OK,Thread Group 1-11,text,true,,114630,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,796,0,0
+1757440288733,285,home page,200,OK,Thread Group 1-41,text,true,,167020,816,50,50,https://www.royalroad.com/home,127,0,0
+1757440288733,127,home page-0,302,Found,Thread Group 1-41,,true,,611,406,50,50,https://www.royalroad.com/,127,0,0
+1757440288861,157,home page-1,200,OK,Thread Group 1-41,text,true,,166409,410,50,50,https://www.royalroad.com/home,141,0,0
+1757440288889,147,search,200,OK,Thread Group 1-13,text,true,,114620,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,135,0,0
+1757440289141,145,search,200,OK,Thread Group 1-20,text,true,,114620,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,133,0,0
+1757440289088,308,home page,200,OK,Thread Group 1-43,text,true,,167047,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440289088,126,home page-0,302,Found,Thread Group 1-43,,true,,613,406,50,50,https://www.royalroad.com/,126,0,0
+1757440289215,181,home page-1,200,OK,Thread Group 1-43,text,true,,166434,410,50,50,https://www.royalroad.com/home,152,0,0
+1757440288953,482,home page,200,OK,Thread Group 1-40,text,true,,167340,816,50,50,https://www.royalroad.com/home,283,0,0
+1757440288953,283,home page-0,302,Found,Thread Group 1-40,,true,,617,406,50,50,https://www.royalroad.com/,283,0,0
+1757440289237,198,home page-1,200,OK,Thread Group 1-40,text,true,,166723,410,50,50,https://www.royalroad.com/home,175,0,0
+1757440289283,155,search,200,OK,Thread Group 1-24,text,true,,114611,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440289200,301,home page,200,OK,Thread Group 1-45,text,true,,167776,814,50,50,https://www.royalroad.com/home,128,0,0
+1757440289200,128,home page-0,302,Found,Thread Group 1-45,,true,,613,405,50,50,https://www.royalroad.com/,128,0,0
+1757440289328,173,home page-1,200,OK,Thread Group 1-45,text,true,,167163,409,50,50,https://www.royalroad.com/home,150,0,0
+1757440289373,146,search,200,OK,Thread Group 1-25,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,137,0,0
+1757440289485,268,search,200,OK,Thread Group 1-21,text,true,,114623,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,255,0,0
+1757440288770,1016,home page,200,OK,Thread Group 1-37,text,true,,167017,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440288770,126,home page-0,302,Found,Thread Group 1-37,,true,,617,405,50,50,https://www.royalroad.com/,126,0,0
+1757440288896,890,home page-1,200,OK,Thread Group 1-37,text,true,,166400,409,50,50,https://www.royalroad.com/home,853,0,0
+1757440289776,126,search,429,Too Many Requests,Thread Group 1-18,,false,Response was null,612,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,126,0,0
+1757440289783,148,search,200,OK,Thread Group 1-23,text,true,,114629,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,140,0,0
+1757440289812,125,home page,429,Too Many Requests,Thread Group 1-42,,false,Response was null,608,406,50,50,https://www.royalroad.com/,125,0,0
+1757440289824,123,clicking mother of learning,429,Too Many Requests,Thread Group 1-5,,false,Response was null,612,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,123,0,0
+1757440289666,303,home page,200,OK,Thread Group 1-39,text,true,,167771,816,50,50,https://www.royalroad.com/home,127,0,0
+1757440289666,127,home page-0,302,Found,Thread Group 1-39,,true,,615,406,50,50,https://www.royalroad.com/,127,0,0
+1757440289793,176,home page-1,200,OK,Thread Group 1-39,text,true,,167156,410,50,50,https://www.royalroad.com/home,146,0,0
+1757440289933,124,home page,429,Too Many Requests,Thread Group 1-44,,false,Response was null,612,406,50,50,https://www.royalroad.com/,124,0,0
+1757440289865,238,clicking mother of learning,200,OK,Thread Group 1-2,text,true,,243714,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,212,0,0
+1757440289973,208,clicking mother of learning,200,OK,Thread Group 1-3,text,true,,243726,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,189,0,0
+1757440290131,127,search,429,Too Many Requests,Thread Group 1-22,,false,Response was null,612,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,127,0,0
+1757440290145,125,search,429,Too Many Requests,Thread Group 1-26,,false,Response was null,606,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,125,0,0
+1757440290207,126,clicking mother of learning,429,Too Many Requests,Thread Group 1-4,,false,Response was null,610,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,126,0,0
+1757440289577,932,home page,200,OK,Thread Group 1-49,text,true,,167367,408,50,50,https://www.royalroad.com/home,761,0,0
+1757440289577,761,home page-0,302,Found,Thread Group 1-49,,true,,619,202,50,50,https://www.royalroad.com/,761,0,0
+1757440290338,171,home page-1,200,OK,Thread Group 1-49,text,true,,166748,206,50,50,https://www.royalroad.com/home,143,0,0
+1757440290390,148,search,200,OK,Thread Group 1-28,text,true,,114625,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,136,0,0
+1757440289588,950,home page,200,OK,Thread Group 1-50,text,true,,166872,408,50,50,https://www.royalroad.com/home,750,0,0
+1757440289588,750,home page-0,302,Found,Thread Group 1-50,,true,,615,202,50,50,https://www.royalroad.com/,750,0,0
+1757440290338,200,home page-1,200,OK,Thread Group 1-50,text,true,,166257,206,50,50,https://www.royalroad.com/home,146,0,0
+1757440290586,470,clicking mother of learning,200,OK,Thread Group 1-8,text,true,,243701,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,307,0,0
+1757440289933,1222,home page,200,OK,Thread Group 1-48,text,true,,167438,816,50,50,https://www.royalroad.com/home,942,0,0
+1757440289933,942,home page-0,302,Found,Thread Group 1-48,,true,,621,406,50,50,https://www.royalroad.com/,942,0,0
+1757440290876,279,home page-1,200,OK,Thread Group 1-48,text,true,,166817,410,50,50,https://www.royalroad.com/home,237,0,0
+1757440290865,293,search,200,OK,Thread Group 1-27,text,true,,114630,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,144,0,0
+1757440290871,360,clicking mother of learning,200,OK,Thread Group 1-6,text,true,,243722,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,242,0,0
+1757440290924,335,clicking mother of learning,200,OK,Thread Group 1-7,text,true,,243709,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,300,0,0
+1757440291095,182,search,200,OK,Thread Group 1-32,text,true,,114613,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,144,0,0
+1757440291142,251,home page,429,Too Many Requests,Thread Group 1-47,,false,Response was null,1225,816,50,50,https://www.royalroad.com/home,125,0,0
+1757440291142,125,home page-0,302,Found,Thread Group 1-47,,true,,609,406,50,50,https://www.royalroad.com/,125,0,0
+1757440291267,126,home page-1,429,Too Many Requests,Thread Group 1-47,,false,,616,410,50,50,https://www.royalroad.com/home,126,0,0
+1757440291264,216,search,200,OK,Thread Group 1-30,text,true,,114611,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,187,0,0
+1757440291241,289,clicking mother of learning,200,OK,Thread Group 1-14,text,true,,243711,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,267,0,0
+1757440291661,126,clicking mother of learning,429,Too Many Requests,Thread Group 1-10,,false,Response was null,610,435,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,126,0,0
+1757440291111,769,search,200,OK,Thread Group 1-29,text,true,,114615,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,744,0,0
+1757440290879,1015,home page,200,OK,Thread Group 1-46,text,true,,167354,816,50,50,https://www.royalroad.com/home,231,0,0
+1757440290879,231,home page-0,302,Found,Thread Group 1-46,,true,,625,406,50,50,https://www.royalroad.com/,231,0,0
+1757440291111,783,home page-1,200,OK,Thread Group 1-46,text,true,,166729,410,50,50,https://www.royalroad.com/home,744,0,0
+1757440291847,254,search,200,OK,Thread Group 1-35,text,true,,114633,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,136,0,0
+1757440291951,160,search,200,OK,Thread Group 1-31,text,true,,114619,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,150,0,0
+1757440291986,256,search,200,OK,Thread Group 1-36,text,true,,114623,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,227,0,0
+1757440291951,291,search,200,OK,Thread Group 1-34,text,true,,114619,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,260,0,0
+1757440291964,383,clicking mother of learning,200,OK,Thread Group 1-1,text,true,,243709,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,247,0,0
+1757440292196,165,search,200,OK,Thread Group 1-38,text,true,,114627,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,153,0,0
+1757440292208,195,search,200,OK,Thread Group 1-33,text,true,,114635,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,161,0,0
+1757440292222,249,clicking mother of learning,200,OK,Thread Group 1-9,text,true,,243725,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,224,0,0
+1757440292190,482,clicking mother of learning,200,OK,Thread Group 1-16,text,true,,243719,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,451,0,0
+1757440292247,471,clicking mother of learning,200,OK,Thread Group 1-12,text,true,,243725,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,412,0,0
+1757440292764,326,clicking mother of learning,200,OK,Thread Group 1-15,text,true,,243717,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,200,0,0
+1757440292764,365,clicking mother of learning,200,OK,Thread Group 1-19,text,true,,243710,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,204,0,0
+1757440292900,229,clicking mother of learning,200,OK,Thread Group 1-11,text,true,,243724,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,198,0,0
+1757440292791,402,clicking mother of learning,200,OK,Thread Group 1-17,text,true,,243720,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,286,0,0
+1757440293022,219,search,200,OK,Thread Group 1-41,text,true,,114626,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,207,0,0
+1757440293042,219,clicking mother of learning,200,OK,Thread Group 1-13,text,true,,243714,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,193,0,0
+1757440293289,213,clicking mother of learning,200,OK,Thread Group 1-20,text,true,,243706,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,186,0,0
+1757440293401,156,search,200,OK,Thread Group 1-43,text,true,,114627,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,135,0,0
+1757440293441,149,search,200,OK,Thread Group 1-40,text,true,,114621,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,136,0,0
+1757440293505,164,search,200,OK,Thread Group 1-45,text,true,,114618,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,144,0,0
+1757440293443,228,clicking mother of learning,200,OK,Thread Group 1-24,text,true,,243717,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,192,0,0
+1757440293525,217,clicking mother of learning,200,OK,Thread Group 1-25,text,true,,243718,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,193,0,0
+1757440293790,167,search,200,OK,Thread Group 1-37,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440293759,296,clicking mother of learning,200,OK,Thread Group 1-21,text,true,,243713,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,196,0,0
+1757440293941,150,search,200,OK,Thread Group 1-42,text,true,,114617,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,138,0,0
+1757440293933,244,clicking mother of learning,200,OK,Thread Group 1-23,text,true,,243701,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,220,0,0
+1757440293908,289,clicking mother of learning,200,OK,Thread Group 1-18,text,true,,243728,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,197,0,0
+1757440293977,234,search,200,OK,Thread Group 1-39,text,true,,114626,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,200,0,0
+1757440294061,153,search,200,OK,Thread Group 1-44,text,true,,114623,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440294275,126,clicking mother of learning,429,Too Many Requests,Thread Group 1-26,,false,Response was null,618,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,126,0,0
+1757440294110,291,home page,200,OK,Thread Group 1-2,text,true,,167764,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440294110,126,home page-0,302,Found,Thread Group 1-2,,true,,615,405,50,50,https://www.royalroad.com/,126,0,0
+1757440294236,165,home page-1,200,OK,Thread Group 1-2,text,true,,167149,409,50,50,https://www.royalroad.com/home,148,0,0
+1757440294339,125,home page,429,Too Many Requests,Thread Group 1-4,,false,Response was null,608,405,50,50,https://www.royalroad.com/,125,0,0
+1757440294188,302,home page,200,OK,Thread Group 1-3,text,true,,166616,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440294188,126,home page-0,302,Found,Thread Group 1-3,,true,,613,405,50,50,https://www.royalroad.com/,126,0,0
+1757440294314,176,home page-1,200,OK,Thread Group 1-3,text,true,,166003,409,50,50,https://www.royalroad.com/home,163,0,0
+1757440294517,126,search,429,Too Many Requests,Thread Group 1-49,,false,Response was null,606,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,126,0,0
+1757440294545,125,search,429,Too Many Requests,Thread Group 1-50,,false,Response was null,610,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,125,0,0
+1757440294540,238,clicking mother of learning,200,OK,Thread Group 1-28,text,true,,243706,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,208,0,0
+1757440293951,862,home page,200,OK,Thread Group 1-5,text,true,,167283,812,50,50,https://www.royalroad.com/home,128,0,0
+1757440293951,128,home page-0,302,Found,Thread Group 1-5,,true,,615,404,50,50,https://www.royalroad.com/,128,0,0
+1757440294079,734,home page-1,200,OK,Thread Group 1-5,text,true,,166668,408,50,50,https://www.royalroad.com/home,687,0,0
+1757440294259,588,clicking mother of learning,200,OK,Thread Group 1-22,text,true,,243706,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,559,0,0
+1757440295162,255,search,200,OK,Thread Group 1-48,text,true,,114627,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,141,0,0
+1757440295062,383,home page,200,OK,Thread Group 1-8,text,true,,167285,814,50,50,https://www.royalroad.com/home,128,0,0
+1757440295062,128,home page-0,302,Found,Thread Group 1-8,,true,,621,405,50,50,https://www.royalroad.com/,128,0,0
+1757440295190,255,home page-1,200,OK,Thread Group 1-8,text,true,,166664,409,50,50,https://www.royalroad.com/home,224,0,0
+1757440295282,290,clicking mother of learning,200,OK,Thread Group 1-32,text,true,,243703,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,244,0,0
+1757440295162,413,clicking mother of learning,200,OK,Thread Group 1-27,text,true,,243706,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,361,0,0
+1757440295396,248,search,200,OK,Thread Group 1-47,text,true,,114628,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,238,0,0
+1757440295265,430,home page,200,OK,Thread Group 1-7,text,true,,167383,814,50,50,https://www.royalroad.com/home,258,0,0
+1757440295265,258,home page-0,302,Found,Thread Group 1-7,,true,,611,405,50,50,https://www.royalroad.com/,258,0,0
+1757440295523,172,home page-1,200,OK,Thread Group 1-7,text,true,,166772,409,50,50,https://www.royalroad.com/home,156,0,0
+1757440295238,487,home page,200,OK,Thread Group 1-6,text,true,,167378,814,50,50,https://www.royalroad.com/home,285,0,0
+1757440295238,285,home page-0,302,Found,Thread Group 1-6,,true,,619,405,50,50,https://www.royalroad.com/,285,0,0
+1757440295523,202,home page-1,200,OK,Thread Group 1-6,text,true,,166759,409,50,50,https://www.royalroad.com/home,176,0,0
+1757440295483,311,clicking mother of learning,200,OK,Thread Group 1-30,text,true,,243705,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,256,0,0
+1757440295538,447,home page,200,OK,Thread Group 1-14,text,true,,166919,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440295538,126,home page-0,302,Found,Thread Group 1-14,,true,,617,405,50,50,https://www.royalroad.com/,126,0,0
+1757440295664,321,home page-1,200,OK,Thread Group 1-14,text,true,,166302,409,50,50,https://www.royalroad.com/home,206,0,0
+1757440295900,199,search,200,OK,Thread Group 1-46,text,true,,114625,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,157,0,0
+1757440295883,332,clicking mother of learning,200,OK,Thread Group 1-29,text,true,,243705,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,223,0,0
+1757440295794,450,home page,200,OK,Thread Group 1-10,text,true,,166912,810,50,50,https://www.royalroad.com/home,230,0,0
+1757440295794,230,home page-0,302,Found,Thread Group 1-10,,true,,617,403,50,50,https://www.royalroad.com/,230,0,0
+1757440296024,220,home page-1,200,OK,Thread Group 1-10,text,true,,166295,407,50,50,https://www.royalroad.com/home,204,0,0
+1757440296104,283,clicking mother of learning,200,OK,Thread Group 1-35,text,true,,243706,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,248,0,0
+1757440296115,285,clicking mother of learning,200,OK,Thread Group 1-31,text,true,,243709,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,253,0,0
+1757440296248,247,clicking mother of learning,200,OK,Thread Group 1-34,text,true,,243701,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,223,0,0
+1757440296366,240,clicking mother of learning,200,OK,Thread Group 1-38,text,true,,243710,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,210,0,0
+1757440296350,297,home page,200,OK,Thread Group 1-1,text,true,,166986,814,50,50,https://www.royalroad.com/home,131,0,0
+1757440296350,131,home page-0,302,Found,Thread Group 1-1,,true,,623,405,50,50,https://www.royalroad.com/,131,0,0
+1757440296481,166,home page-1,200,OK,Thread Group 1-1,text,true,,166363,409,50,50,https://www.royalroad.com/home,146,0,0
+1757440296407,270,clicking mother of learning,200,OK,Thread Group 1-33,text,true,,243708,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,196,0,0
+1757440296475,501,home page,200,OK,Thread Group 1-9,text,true,,166496,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440296475,126,home page-0,302,Found,Thread Group 1-9,,true,,613,405,50,50,https://www.royalroad.com/,126,0,0
+1757440296601,375,home page-1,200,OK,Thread Group 1-9,text,true,,165883,409,50,50,https://www.royalroad.com/home,353,0,0
+1757440296679,303,home page,200,OK,Thread Group 1-16,text,true,,167394,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440296679,126,home page-0,302,Found,Thread Group 1-16,,true,,617,405,50,50,https://www.royalroad.com/,126,0,0
+1757440296805,177,home page-1,200,OK,Thread Group 1-16,text,true,,166777,409,50,50,https://www.royalroad.com/home,157,0,0
+1757440296726,398,home page,200,OK,Thread Group 1-12,text,true,,167315,814,50,50,https://www.royalroad.com/home,212,0,0
+1757440296726,212,home page-0,302,Found,Thread Group 1-12,,true,,615,405,50,50,https://www.royalroad.com/,212,0,0
+1757440296938,186,home page-1,200,OK,Thread Group 1-12,text,true,,166700,409,50,50,https://www.royalroad.com/home,152,0,0
+1757440296244,972,clicking mother of learning,200,OK,Thread Group 1-36,text,true,,243723,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,948,0,0
+1757440297097,301,home page,200,OK,Thread Group 1-15,text,true,,166644,814,50,50,https://www.royalroad.com/home,129,0,0
+1757440297097,129,home page-0,302,Found,Thread Group 1-15,,true,,611,405,50,50,https://www.royalroad.com/,129,0,0
+1757440297226,172,home page-1,200,OK,Thread Group 1-15,text,true,,166033,409,50,50,https://www.royalroad.com/home,153,0,0
+1757440297136,289,home page,200,OK,Thread Group 1-11,text,true,,167373,812,50,50,https://www.royalroad.com/home,124,0,0
+1757440297136,124,home page-0,302,Found,Thread Group 1-11,,true,,613,404,50,50,https://www.royalroad.com/,124,0,0
+1757440297260,165,home page-1,200,OK,Thread Group 1-11,text,true,,166760,408,50,50,https://www.royalroad.com/home,145,0,0
+1757440297248,222,clicking mother of learning,200,OK,Thread Group 1-41,text,true,,243715,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,192,0,0
+1757440297136,345,home page,200,OK,Thread Group 1-19,text,true,,167329,814,50,50,https://www.royalroad.com/home,124,0,0
+1757440297136,124,home page-0,302,Found,Thread Group 1-19,,true,,613,405,50,50,https://www.royalroad.com/,124,0,0
+1757440297260,221,home page-1,200,OK,Thread Group 1-19,text,true,,166716,409,50,50,https://www.royalroad.com/home,149,0,0
+1757440297592,125,clicking mother of learning,429,Too Many Requests,Thread Group 1-40,,false,Response was null,608,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,125,0,0
+1757440297676,125,clicking mother of learning,429,Too Many Requests,Thread Group 1-45,,false,Response was null,606,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,125,0,0
+1757440297560,241,clicking mother of learning,200,OK,Thread Group 1-43,text,true,,243699,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,197,0,0
+1757440297196,989,home page,200,OK,Thread Group 1-17,text,true,,166999,814,50,50,https://www.royalroad.com/home,127,0,0
+1757440297196,127,home page-0,302,Found,Thread Group 1-17,,true,,613,405,50,50,https://www.royalroad.com/,127,0,0
+1757440297323,862,home page-1,200,OK,Thread Group 1-17,text,true,,166386,409,50,50,https://www.royalroad.com/home,844,0,0
+1757440297510,722,home page,200,OK,Thread Group 1-20,text,true,,167389,814,50,50,https://www.royalroad.com/home,527,0,0
+1757440297510,527,home page-0,302,Found,Thread Group 1-20,,true,,613,405,50,50,https://www.royalroad.com/,527,0,0
+1757440298038,194,home page-1,200,OK,Thread Group 1-20,text,true,,166776,409,50,50,https://www.royalroad.com/home,154,0,0
+1757440297269,972,home page,200,OK,Thread Group 1-13,text,true,,167788,814,50,50,https://www.royalroad.com/home,768,0,0
+1757440297269,768,home page-0,302,Found,Thread Group 1-13,,true,,613,405,50,50,https://www.royalroad.com/,768,0,0
+1757440298038,203,home page-1,200,OK,Thread Group 1-13,text,true,,167175,409,50,50,https://www.royalroad.com/home,154,0,0
+1757440297959,288,clicking mother of learning,200,OK,Thread Group 1-37,text,true,,243706,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,247,0,0
+1757440297749,593,home page,200,OK,Thread Group 1-25,text,true,,167388,814,50,50,https://www.royalroad.com/home,127,0,0
+1757440297749,127,home page-0,302,Found,Thread Group 1-25,,true,,611,405,50,50,https://www.royalroad.com/,127,0,0
+1757440297876,466,home page-1,200,OK,Thread Group 1-25,text,true,,166777,409,50,50,https://www.royalroad.com/home,434,0,0
+1757440298098,247,clicking mother of learning,200,OK,Thread Group 1-42,text,true,,243706,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,198,0,0
+1757440297676,681,home page,200,OK,Thread Group 1-24,text,true,,167738,812,50,50,https://www.royalroad.com/home,126,0,0
+1757440297676,126,home page-0,302,Found,Thread Group 1-24,,true,,613,404,50,50,https://www.royalroad.com/,126,0,0
+1757440297802,555,home page-1,200,OK,Thread Group 1-24,text,true,,167125,408,50,50,https://www.royalroad.com/home,506,0,0
+1757440298062,301,home page,200,OK,Thread Group 1-21,text,true,,167419,814,50,50,https://www.royalroad.com/home,127,0,0
+1757440298062,127,home page-0,302,Found,Thread Group 1-21,,true,,613,405,50,50,https://www.royalroad.com/,127,0,0
+1757440298189,174,home page-1,200,OK,Thread Group 1-21,text,true,,166806,409,50,50,https://www.royalroad.com/home,160,0,0
+1757440298403,124,home page,429,Too Many Requests,Thread Group 1-26,,false,Response was null,604,405,50,50,https://www.royalroad.com/,124,0,0
+1757440298469,125,search,429,Too Many Requests,Thread Group 1-4,,false,Response was null,610,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,125,0,0
+1757440298403,312,search,200,OK,Thread Group 1-2,text,true,,114622,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,191,0,0
+1757440298497,224,search,200,OK,Thread Group 1-3,text,true,,114613,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,212,0,0
+1757440298648,125,clicking mother of learning,429,Too Many Requests,Thread Group 1-49,,false,Response was null,610,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,125,0,0
+1757440298671,124,clicking mother of learning,429,Too Many Requests,Thread Group 1-50,,false,Response was null,610,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,124,0,0
+1757440298820,125,search,429,Too Many Requests,Thread Group 1-5,,false,Response was null,608,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,125,0,0
+1757440298851,125,home page,429,Too Many Requests,Thread Group 1-22,,false,Response was null,608,405,50,50,https://www.royalroad.com/,125,0,0
+1757440298217,1044,clicking mother of learning,200,OK,Thread Group 1-44,text,true,,243699,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,1010,0,0
+1757440298184,1091,home page,200,OK,Thread Group 1-23,text,true,,166960,814,50,50,https://www.royalroad.com/home,137,0,0
+1757440298184,137,home page-0,302,Found,Thread Group 1-23,,true,,609,405,50,50,https://www.royalroad.com/,137,0,0
+1757440298322,953,home page-1,200,OK,Thread Group 1-23,text,true,,166351,409,50,50,https://www.royalroad.com/home,939,0,0
+1757440298218,1124,clicking mother of learning,200,OK,Thread Group 1-39,text,true,,243706,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,1083,0,0
+1757440298204,1148,home page,200,OK,Thread Group 1-18,text,true,,167744,814,50,50,https://www.royalroad.com/home,935,0,0
+1757440298204,935,home page-0,302,Found,Thread Group 1-18,,true,,615,405,50,50,https://www.royalroad.com/,935,0,0
+1757440299139,213,home page-1,200,OK,Thread Group 1-18,text,true,,167129,409,50,50,https://www.royalroad.com/home,157,0,0
+1757440298786,629,home page,200,OK,Thread Group 1-28,text,true,,167050,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440298786,126,home page-0,302,Found,Thread Group 1-28,,true,,613,406,50,50,https://www.royalroad.com/,126,0,0
+1757440298912,503,home page-1,200,OK,Thread Group 1-28,text,true,,166437,410,50,50,https://www.royalroad.com/home,489,0,0
+1757440299451,263,search,200,OK,Thread Group 1-8,text,true,,114630,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,143,0,0
+1757440299423,400,clicking mother of learning,200,OK,Thread Group 1-48,text,true,,243705,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,283,0,0
+1757440299703,157,search,200,OK,Thread Group 1-7,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440299650,280,clicking mother of learning,200,OK,Thread Group 1-47,text,true,,243721,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,203,0,0
+1757440299733,238,search,200,OK,Thread Group 1-6,text,true,,114637,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,193,0,0
+1757440299578,407,home page,200,OK,Thread Group 1-32,text,true,,167388,816,50,50,https://www.royalroad.com/home,233,0,0
+1757440299578,233,home page-0,302,Found,Thread Group 1-32,,true,,621,406,50,50,https://www.royalroad.com/,233,0,0
+1757440299811,174,home page-1,200,OK,Thread Group 1-32,text,true,,166767,410,50,50,https://www.royalroad.com/home,144,0,0
+1757440299991,172,search,200,OK,Thread Group 1-14,text,true,,114625,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,160,0,0
+1757440299802,393,home page,200,OK,Thread Group 1-30,text,true,,167262,816,50,50,https://www.royalroad.com/home,149,0,0
+1757440299802,149,home page-0,302,Found,Thread Group 1-30,,true,,611,406,50,50,https://www.royalroad.com/,149,0,0
+1757440299950,245,home page-1,200,OK,Thread Group 1-30,text,true,,166651,410,50,50,https://www.royalroad.com/home,213,0,0
+1757440300249,157,search,200,OK,Thread Group 1-10,text,true,,114620,466,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440299582,856,home page,200,OK,Thread Group 1-27,text,true,,167424,814,50,50,https://www.royalroad.com/home,229,0,0
+1757440299582,229,home page-0,302,Found,Thread Group 1-27,,true,,615,405,50,50,https://www.royalroad.com/,229,0,0
+1757440299811,627,home page-1,200,OK,Thread Group 1-27,text,true,,166809,409,50,50,https://www.royalroad.com/home,596,0,0
+1757440300105,339,clicking mother of learning,200,OK,Thread Group 1-46,text,true,,243702,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,289,0,0
+1757440300221,326,home page,200,OK,Thread Group 1-29,text,true,,166908,816,50,50,https://www.royalroad.com/home,127,0,0
+1757440300221,127,home page-0,302,Found,Thread Group 1-29,,true,,621,406,50,50,https://www.royalroad.com/,127,0,0
+1757440300349,198,home page-1,200,OK,Thread Group 1-29,text,true,,166287,410,50,50,https://www.royalroad.com/home,161,0,0
+1757440300407,287,home page,200,OK,Thread Group 1-31,text,true,,167016,816,50,50,https://www.royalroad.com/home,125,0,0
+1757440300407,125,home page-0,302,Found,Thread Group 1-31,,true,,617,406,50,50,https://www.royalroad.com/,125,0,0
+1757440300532,162,home page-1,200,OK,Thread Group 1-31,text,true,,166399,410,50,50,https://www.royalroad.com/home,143,0,0
+1757440300502,282,home page,200,OK,Thread Group 1-34,text,true,,167365,816,50,50,https://www.royalroad.com/home,125,0,0
+1757440300502,125,home page-0,302,Found,Thread Group 1-34,,true,,615,406,50,50,https://www.royalroad.com/,125,0,0
+1757440300627,157,home page-1,200,OK,Thread Group 1-34,text,true,,166750,410,50,50,https://www.royalroad.com/home,143,0,0
+1757440300652,151,search,200,OK,Thread Group 1-1,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,134,0,0
+1757440300612,389,home page,200,OK,Thread Group 1-38,text,true,,167390,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440300612,126,home page-0,302,Found,Thread Group 1-38,,true,,619,405,50,50,https://www.royalroad.com/,126,0,0
+1757440300738,263,home page-1,200,OK,Thread Group 1-38,text,true,,166771,409,50,50,https://www.royalroad.com/home,147,0,0
+1757440300981,178,search,200,OK,Thread Group 1-9,text,true,,114611,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,168,0,0
+1757440301130,164,search,200,OK,Thread Group 1-12,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,140,0,0
+1757440300392,1084,home page,200,OK,Thread Group 1-35,text,true,,167301,816,50,50,https://www.royalroad.com/home,127,0,0
+1757440300392,127,home page-0,302,Found,Thread Group 1-35,,true,,623,406,50,50,https://www.royalroad.com/,127,0,0
+1757440300519,957,home page-1,200,OK,Thread Group 1-35,text,true,,166678,410,50,50,https://www.royalroad.com/home,941,0,0
+1757440300988,508,search,200,OK,Thread Group 1-16,text,true,,114631,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,494,0,0
+1757440301403,149,search,200,OK,Thread Group 1-15,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,138,0,0
+1757440301430,178,search,200,OK,Thread Group 1-11,text,true,,114638,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,134,0,0
+1757440301221,397,home page,200,OK,Thread Group 1-36,text,true,,166635,816,50,50,https://www.royalroad.com/home,203,0,0
+1757440301221,203,home page-0,302,Found,Thread Group 1-36,,true,,611,406,50,50,https://www.royalroad.com/,203,0,0
+1757440301424,194,home page-1,200,OK,Thread Group 1-36,text,true,,166024,410,50,50,https://www.royalroad.com/home,174,0,0
+1757440301482,198,search,200,OK,Thread Group 1-19,text,true,,114623,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,150,0,0
+1757440300682,1014,home page,200,OK,Thread Group 1-33,text,true,,167396,816,50,50,https://www.royalroad.com/home,794,0,0
+1757440300682,794,home page-0,302,Found,Thread Group 1-33,,true,,619,406,50,50,https://www.royalroad.com/,794,0,0
+1757440301476,220,home page-1,200,OK,Thread Group 1-33,text,true,,166777,410,50,50,https://www.royalroad.com/home,179,0,0
+1757440301723,573,home page,200,OK,Thread Group 1-40,text,true,,166908,816,50,50,https://www.royalroad.com/home,125,0,0
+1757440301807,489,home page,200,OK,Thread Group 1-45,text,true,,167403,814,50,50,https://www.royalroad.com/home,123,0,0
+1757440301723,125,home page-0,302,Found,Thread Group 1-40,,true,,615,406,50,50,https://www.royalroad.com/,125,0,0
+1757440301807,123,home page-0,302,Found,Thread Group 1-45,,true,,617,405,50,50,https://www.royalroad.com/,123,0,0
+1757440301848,448,home page-1,200,OK,Thread Group 1-40,text,true,,166293,410,50,50,https://www.royalroad.com/home,413,0,0
+1757440301930,366,home page-1,200,OK,Thread Group 1-45,text,true,,166786,409,50,50,https://www.royalroad.com/home,331,0,0
+1757440302250,126,home page,429,Too Many Requests,Thread Group 1-37,,false,Response was null,608,405,50,50,https://www.royalroad.com/,126,0,0
+1757440302246,148,search,200,OK,Thread Group 1-13,text,true,,114611,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,136,0,0
+1757440302238,156,search,200,OK,Thread Group 1-20,text,true,,114615,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,138,0,0
+1757440302189,262,search,200,OK,Thread Group 1-17,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,248,0,0
+1757440301471,995,home page,200,OK,Thread Group 1-41,text,true,,167430,816,50,50,https://www.royalroad.com/home,134,0,0
+1757440301471,134,home page-0,302,Found,Thread Group 1-41,,true,,621,406,50,50,https://www.royalroad.com/,134,0,0
+1757440301606,860,home page-1,200,OK,Thread Group 1-41,text,true,,166809,410,50,50,https://www.royalroad.com/home,848,0,0
+1757440302347,147,search,200,OK,Thread Group 1-25,text,true,,114617,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440302362,159,search,200,OK,Thread Group 1-24,text,true,,114621,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,140,0,0
+1757440302368,166,search,200,OK,Thread Group 1-21,text,true,,114620,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,143,0,0
+1757440301805,729,home page,200,OK,Thread Group 1-43,text,true,,166910,816,50,50,https://www.royalroad.com/home,123,0,0
+1757440301805,123,home page-0,302,Found,Thread Group 1-43,,true,,619,406,50,50,https://www.royalroad.com/,123,0,0
+1757440301929,605,home page-1,200,OK,Thread Group 1-43,text,true,,166291,410,50,50,https://www.royalroad.com/home,573,0,0
+1757440302599,125,clicking mother of learning,429,Too Many Requests,Thread Group 1-4,,false,Response was null,608,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,125,0,0
+1757440302778,124,home page,429,Too Many Requests,Thread Group 1-49,,false,Response was null,610,406,50,50,https://www.royalroad.com/,124,0,0
+1757440302800,123,home page,429,Too Many Requests,Thread Group 1-50,,false,Response was null,608,406,50,50,https://www.royalroad.com/,123,0,0
+1757440302720,252,clicking mother of learning,200,OK,Thread Group 1-2,text,true,,243718,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,210,0,0
+1757440302723,249,clicking mother of learning,200,OK,Thread Group 1-3,text,true,,243716,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,205,0,0
+1757440302945,125,clicking mother of learning,429,Too Many Requests,Thread Group 1-5,,false,Response was null,610,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,125,0,0
+1757440302981,123,search,429,Too Many Requests,Thread Group 1-22,,false,Response was null,614,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,123,0,0
+1757440302527,743,search,200,OK,Thread Group 1-26,text,true,,114615,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,723,0,0
+1757440302349,925,home page,200,OK,Thread Group 1-42,text,true,,167405,816,50,50,https://www.royalroad.com/home,132,0,0
+1757440302349,132,home page-0,302,Found,Thread Group 1-42,,true,,617,406,50,50,https://www.royalroad.com/,132,0,0
+1757440302481,793,home page-1,200,OK,Thread Group 1-42,text,true,,166788,410,50,50,https://www.royalroad.com/home,775,0,0
+1757440303276,253,search,200,OK,Thread Group 1-23,text,true,,114625,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,141,0,0
+1757440303357,257,search,200,OK,Thread Group 1-18,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,172,0,0
+1757440303417,237,search,200,OK,Thread Group 1-28,text,true,,114618,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,220,0,0
+1757440303264,397,home page,200,OK,Thread Group 1-44,text,true,,166931,816,50,50,https://www.royalroad.com/home,124,0,0
+1757440303264,124,home page-0,302,Found,Thread Group 1-44,,true,,615,406,50,50,https://www.royalroad.com/,124,0,0
+1757440303389,272,home page-1,200,OK,Thread Group 1-44,text,true,,166316,410,50,50,https://www.royalroad.com/home,248,0,0
+1757440303348,396,home page,200,OK,Thread Group 1-39,text,true,,167250,816,50,50,https://www.royalroad.com/home,175,0,0
+1757440303348,175,home page-0,302,Found,Thread Group 1-39,,true,,613,406,50,50,https://www.royalroad.com/,175,0,0
+1757440303523,221,home page-1,200,OK,Thread Group 1-39,text,true,,166637,410,50,50,https://www.royalroad.com/home,156,0,0
+1757440303716,332,clicking mother of learning,200,OK,Thread Group 1-8,text,true,,243738,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,286,0,0
+1757440303866,240,clicking mother of learning,200,OK,Thread Group 1-7,text,true,,243719,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,200,0,0
+1757440303829,309,home page,200,OK,Thread Group 1-48,text,true,,167369,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440303829,126,home page-0,302,Found,Thread Group 1-48,,true,,615,406,50,50,https://www.royalroad.com/,126,0,0
+1757440303955,183,home page-1,200,OK,Thread Group 1-48,text,true,,166754,410,50,50,https://www.royalroad.com/home,163,0,0
+1757440303989,182,search,200,OK,Thread Group 1-32,text,true,,114619,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,164,0,0
+1757440304199,126,search,429,Too Many Requests,Thread Group 1-30,,false,Response was null,610,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,126,0,0
+1757440304166,266,clicking mother of learning,200,OK,Thread Group 1-14,text,true,,243720,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,245,0,0
+1757440303937,556,home page,200,OK,Thread Group 1-47,text,true,,167055,816,50,50,https://www.royalroad.com/home,399,0,0
+1757440303937,399,home page-0,302,Found,Thread Group 1-47,,true,,619,406,50,50,https://www.royalroad.com/,399,0,0
+1757440304336,157,home page-1,200,OK,Thread Group 1-47,text,true,,166436,410,50,50,https://www.royalroad.com/home,143,0,0
+1757440304440,161,search,200,OK,Thread Group 1-27,text,true,,114620,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440304413,240,clicking mother of learning,200,OK,Thread Group 1-10,text,true,,243713,435,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,205,0,0
+1757440303972,682,clicking mother of learning,200,OK,Thread Group 1-6,text,true,,243739,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,629,0,0
+1757440304549,161,search,200,OK,Thread Group 1-29,text,true,,114625,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,140,0,0
+1757440304452,303,home page,200,OK,Thread Group 1-46,text,true,,166892,816,50,50,https://www.royalroad.com/home,127,0,0
+1757440304452,127,home page-0,302,Found,Thread Group 1-46,,true,,617,406,50,50,https://www.royalroad.com/,127,0,0
+1757440304580,175,home page-1,200,OK,Thread Group 1-46,text,true,,166275,410,50,50,https://www.royalroad.com/home,143,0,0
+1757440304699,269,search,200,OK,Thread Group 1-31,text,true,,114625,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,147,0,0
+1757440304790,181,search,200,OK,Thread Group 1-34,text,true,,114620,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,169,0,0
+1757440304809,290,clicking mother of learning,200,OK,Thread Group 1-1,text,true,,243704,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,258,0,0
+1757440305006,146,search,200,OK,Thread Group 1-38,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,133,0,0
+1757440305167,262,clicking mother of learning,200,OK,Thread Group 1-9,text,true,,243701,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,238,0,0
+1757440305302,253,clicking mother of learning,200,OK,Thread Group 1-12,text,true,,243705,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,194,0,0
+1757440305484,163,search,200,OK,Thread Group 1-35,text,true,,114634,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,155,0,0
+1757440305499,228,clicking mother of learning,200,OK,Thread Group 1-16,text,true,,243720,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,199,0,0
+1757440305559,215,clicking mother of learning,200,OK,Thread Group 1-15,text,true,,243719,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,185,0,0
+1757440305623,155,search,200,OK,Thread Group 1-36,text,true,,114620,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,141,0,0
+1757440305615,219,clicking mother of learning,200,OK,Thread Group 1-11,text,true,,243710,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,195,0,0
+1757440305703,269,search,200,OK,Thread Group 1-33,text,true,,114622,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,140,0,0
+1757440305687,398,clicking mother of learning,200,OK,Thread Group 1-19,text,true,,243705,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,273,0,0
+1757440306303,262,search,200,OK,Thread Group 1-40,text,true,,114631,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,246,0,0
+1757440306303,262,search,200,OK,Thread Group 1-45,text,true,,114628,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,246,0,0
+1757440306383,304,search,200,OK,Thread Group 1-37,text,true,,114627,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,272,0,0
+1757440306400,288,clicking mother of learning,200,OK,Thread Group 1-20,text,true,,243727,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,258,0,0
+1757440306542,277,search,200,OK,Thread Group 1-43,text,true,,114625,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,237,0,0
+1757440306458,374,clicking mother of learning,200,OK,Thread Group 1-17,text,true,,243704,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,319,0,0
+1757440306474,362,search,200,OK,Thread Group 1-41,text,true,,114617,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,297,0,0
+1757440306400,436,clicking mother of learning,200,OK,Thread Group 1-13,text,true,,243712,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,367,0,0
+1757440306542,403,clicking mother of learning,200,OK,Thread Group 1-21,text,true,,243708,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,341,0,0
+1757440306526,421,clicking mother of learning,200,OK,Thread Group 1-24,text,true,,243714,436,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,363,0,0
+1757440306502,445,clicking mother of learning,200,OK,Thread Group 1-25,text,true,,243709,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,313,0,0
+1757440306732,425,home page,200,OK,Thread Group 1-4,text,true,,167438,814,50,50,https://www.royalroad.com/home,149,0,0
+1757440306732,149,home page-0,302,Found,Thread Group 1-4,,true,,617,405,50,50,https://www.royalroad.com/,149,0,0
+1757440306882,275,home page-1,200,OK,Thread Group 1-4,text,true,,166821,409,50,50,https://www.royalroad.com/home,150,0,0
+1757440306908,255,search,200,OK,Thread Group 1-49,text,true,,114623,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,237,0,0
+1757440307111,124,clicking mother of learning,429,Too Many Requests,Thread Group 1-22,,false,Response was null,608,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,124,0,0
+1757440307276,123,clicking mother of learning,429,Too Many Requests,Thread Group 1-26,,false,Response was null,616,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,123,0,0
+1757440307282,124,search,429,Too Many Requests,Thread Group 1-42,,false,Response was null,614,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,124,0,0
+1757440306926,634,search,200,OK,Thread Group 1-50,text,true,,114623,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,621,0,0
+1757440306977,692,home page,200,OK,Thread Group 1-3,text,true,,167394,814,50,50,https://www.royalroad.com/home,165,0,0
+1757440306980,689,home page,200,OK,Thread Group 1-2,text,true,,167342,814,50,50,https://www.royalroad.com/home,162,0,0
+1757440306977,165,home page-0,302,Found,Thread Group 1-3,,true,,615,405,50,50,https://www.royalroad.com/,165,0,0
+1757440306980,162,home page-0,302,Found,Thread Group 1-2,,true,,609,405,50,50,https://www.royalroad.com/,162,0,0
+1757440307142,527,home page-1,200,OK,Thread Group 1-3,text,true,,166779,409,50,50,https://www.royalroad.com/home,449,0,0
+1757440307142,527,home page-1,200,OK,Thread Group 1-2,text,true,,166733,409,50,50,https://www.royalroad.com/home,446,0,0
+1757440307074,638,home page,200,OK,Thread Group 1-5,text,true,,166921,812,50,50,https://www.royalroad.com/home,463,0,0
+1757440307074,463,home page-0,302,Found,Thread Group 1-5,,true,,617,404,50,50,https://www.royalroad.com/,463,0,0
+1757440307537,175,home page-1,200,OK,Thread Group 1-5,text,true,,166304,408,50,50,https://www.royalroad.com/home,158,0,0
+1757440307536,222,clicking mother of learning,200,OK,Thread Group 1-23,text,true,,243704,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,201,0,0
+1757440307667,164,search,200,OK,Thread Group 1-44,text,true,,114625,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,147,0,0
+1757440307658,217,clicking mother of learning,200,OK,Thread Group 1-28,text,true,,243715,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,193,0,0
+1757440307621,268,clicking mother of learning,200,OK,Thread Group 1-18,text,true,,243706,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,212,0,0
+1757440307751,159,search,200,OK,Thread Group 1-39,text,true,,114623,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,143,0,0
+1757440308146,271,search,200,OK,Thread Group 1-48,text,true,,114628,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,158,0,0
+1757440308056,456,home page,200,OK,Thread Group 1-8,text,true,,166904,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440308056,126,home page-0,302,Found,Thread Group 1-8,,true,,611,405,50,50,https://www.royalroad.com/,126,0,0
+1757440308182,330,home page-1,200,OK,Thread Group 1-8,text,true,,166293,409,50,50,https://www.royalroad.com/home,304,0,0
+1757440308175,478,clicking mother of learning,200,OK,Thread Group 1-32,text,true,,243710,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,440,0,0
+1757440308115,656,home page,200,OK,Thread Group 1-7,text,true,,167055,814,50,50,https://www.royalroad.com/home,125,0,0
+1757440308115,125,home page-0,302,Found,Thread Group 1-7,,true,,615,405,50,50,https://www.royalroad.com/,125,0,0
+1757440308240,531,home page-1,200,OK,Thread Group 1-7,text,true,,166440,409,50,50,https://www.royalroad.com/home,390,0,0
+1757440308440,339,home page,200,OK,Thread Group 1-14,text,true,,167258,814,50,50,https://www.royalroad.com/home,124,0,0
+1757440308440,124,home page-0,302,Found,Thread Group 1-14,,true,,617,405,50,50,https://www.royalroad.com/,124,0,0
+1757440308565,214,home page-1,200,OK,Thread Group 1-14,text,true,,166641,409,50,50,https://www.royalroad.com/home,172,0,0
+1757440308500,282,search,200,OK,Thread Group 1-47,text,true,,114628,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,229,0,0
+1757440308327,459,clicking mother of learning,200,OK,Thread Group 1-30,text,true,,243716,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,428,0,0
+1757440308604,265,clicking mother of learning,200,OK,Thread Group 1-27,text,true,,243711,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,226,0,0
+1757440308759,174,search,200,OK,Thread Group 1-46,text,true,,114621,469,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,156,0,0
+1757440308661,302,home page,200,OK,Thread Group 1-10,text,true,,167740,810,50,50,https://www.royalroad.com/home,125,0,0
+1757440308661,125,home page-0,302,Found,Thread Group 1-10,,true,,615,403,50,50,https://www.royalroad.com/,125,0,0
+1757440308786,177,home page-1,200,OK,Thread Group 1-10,text,true,,167125,407,50,50,https://www.royalroad.com/home,162,0,0
+1757440308718,253,clicking mother of learning,200,OK,Thread Group 1-29,text,true,,243710,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,197,0,0
+1757440308973,244,clicking mother of learning,200,OK,Thread Group 1-31,text,true,,243701,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,204,0,0
+1757440308977,241,clicking mother of learning,200,OK,Thread Group 1-34,text,true,,243720,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,198,0,0
+1757440309105,478,home page,200,OK,Thread Group 1-1,text,true,,166965,814,50,50,https://www.royalroad.com/home,124,0,0
+1757440309105,124,home page-0,302,Found,Thread Group 1-1,,true,,625,405,50,50,https://www.royalroad.com/,124,0,0
+1757440309230,353,home page-1,200,OK,Thread Group 1-1,text,true,,166340,409,50,50,https://www.royalroad.com/home,334,0,0
+1757440309156,514,clicking mother of learning,200,OK,Thread Group 1-38,text,true,,243712,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,482,0,0
+1757440309436,299,home page,200,OK,Thread Group 1-9,text,true,,167403,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440309436,126,home page-0,302,Found,Thread Group 1-9,,true,,615,405,50,50,https://www.royalroad.com/,126,0,0
+1757440309562,173,home page-1,200,OK,Thread Group 1-9,text,true,,166788,409,50,50,https://www.royalroad.com/home,154,0,0
+1757440308662,1213,home page,200,OK,Thread Group 1-6,text,true,,166594,814,50,50,https://www.royalroad.com/home,125,0,0
+1757440308662,125,home page-0,302,Found,Thread Group 1-6,,true,,615,405,50,50,https://www.royalroad.com/,125,0,0
+1757440308787,1088,home page-1,200,OK,Thread Group 1-6,text,true,,165979,409,50,50,https://www.royalroad.com/home,1064,0,0
+1757440309650,271,clicking mother of learning,200,OK,Thread Group 1-35,text,true,,243704,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,250,0,0
+1757440309783,208,clicking mother of learning,200,OK,Thread Group 1-36,text,true,,243708,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,184,0,0
+1757440309735,293,home page,200,OK,Thread Group 1-16,text,true,,167362,814,50,50,https://www.royalroad.com/home,125,0,0
+1757440309735,125,home page-0,302,Found,Thread Group 1-16,,true,,611,405,50,50,https://www.royalroad.com/,125,0,0
+1757440309859,169,home page-1,200,OK,Thread Group 1-16,text,true,,166751,409,50,50,https://www.royalroad.com/home,155,0,0
+1757440309781,316,home page,200,OK,Thread Group 1-15,text,true,,167437,814,50,50,https://www.royalroad.com/home,127,0,0
+1757440309781,127,home page-0,302,Found,Thread Group 1-15,,true,,615,405,50,50,https://www.royalroad.com/,127,0,0
+1757440309908,189,home page-1,200,OK,Thread Group 1-15,text,true,,166822,409,50,50,https://www.royalroad.com/home,175,0,0
+1757440309841,294,home page,200,OK,Thread Group 1-11,text,true,,167378,812,50,50,https://www.royalroad.com/home,125,0,0
+1757440309841,125,home page-0,302,Found,Thread Group 1-11,,true,,621,404,50,50,https://www.royalroad.com/,125,0,0
+1757440309967,168,home page-1,200,OK,Thread Group 1-11,text,true,,166757,408,50,50,https://www.royalroad.com/home,152,0,0
+1757440309977,251,clicking mother of learning,200,OK,Thread Group 1-33,text,true,,243699,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,201,0,0
+1757440309563,1038,home page,200,OK,Thread Group 1-12,text,true,,166526,814,50,50,https://www.royalroad.com/home,126,0,0
+1757440309563,126,home page-0,302,Found,Thread Group 1-12,,true,,619,405,50,50,https://www.royalroad.com/,126,0,0
+1757440309689,912,home page-1,200,OK,Thread Group 1-12,text,true,,165907,409,50,50,https://www.royalroad.com/home,887,0,0
+1757440310092,637,home page,200,OK,Thread Group 1-19,text,true,,166919,814,50,50,https://www.royalroad.com/home,459,0,0
+1757440310092,459,home page-0,302,Found,Thread Group 1-19,,true,,613,405,50,50,https://www.royalroad.com/,459,0,0
+1757440310552,177,home page-1,200,OK,Thread Group 1-19,text,true,,166306,409,50,50,https://www.royalroad.com/home,142,0,0
+1757440310566,229,clicking mother of learning,200,OK,Thread Group 1-45,text,true,,243695,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,189,0,0
+1757440310569,244,clicking mother of learning,200,OK,Thread Group 1-40,text,true,,243711,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,189,0,0
+1757440310689,346,clicking mother of learning,200,OK,Thread Group 1-37,text,true,,243718,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,198,0,0
+1757440310824,327,clicking mother of learning,200,OK,Thread Group 1-43,text,true,,243722,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,183,0,0
+1757440310841,386,clicking mother of learning,200,OK,Thread Group 1-41,text,true,,243722,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,270,0,0
+1757440310839,399,home page,200,OK,Thread Group 1-17,text,true,,167334,814,50,50,https://www.royalroad.com/home,158,0,0
+1757440310839,158,home page-0,302,Found,Thread Group 1-17,,true,,617,405,50,50,https://www.royalroad.com/,158,0,0
+1757440310997,241,home page-1,200,OK,Thread Group 1-17,text,true,,166717,409,50,50,https://www.royalroad.com/home,222,0,0
+1757440311163,124,search,429,Too Many Requests,Thread Group 1-4,,false,Response was null,610,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,124,0,0
+1757440311163,124,clicking mother of learning,429,Too Many Requests,Thread Group 1-49,,false,Response was null,612,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,124,0,0
+1757440311237,124,home page,429,Too Many Requests,Thread Group 1-22,,false,Response was null,610,405,50,50,https://www.royalroad.com/,124,0,0
+1757440310952,450,home page,200,OK,Thread Group 1-24,text,true,,166528,812,50,50,https://www.royalroad.com/home,267,0,0
+1757440310952,267,home page-0,302,Found,Thread Group 1-24,,true,,611,404,50,50,https://www.royalroad.com/,267,0,0
+1757440311219,183,home page-1,200,OK,Thread Group 1-24,text,true,,165917,408,50,50,https://www.royalroad.com/home,152,0,0
+1757440310953,455,home page,200,OK,Thread Group 1-25,text,true,,166867,814,50,50,https://www.royalroad.com/home,262,0,0
+1757440310953,262,home page-0,302,Found,Thread Group 1-25,,true,,617,405,50,50,https://www.royalroad.com/,262,0,0
+1757440311216,192,home page-1,200,OK,Thread Group 1-25,text,true,,166250,409,50,50,https://www.royalroad.com/home,155,0,0
+1757440311402,124,home page,429,Too Many Requests,Thread Group 1-26,,false,Response was null,608,405,50,50,https://www.royalroad.com/,124,0,0
+1757440311407,122,clicking mother of learning,429,Too Many Requests,Thread Group 1-42,,false,Response was null,608,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,122,0,0
+1757440311566,225,clicking mother of learning,200,OK,Thread Group 1-50,text,true,,243710,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,194,0,0
+1757440310838,985,home page,200,OK,Thread Group 1-13,text,true,,167394,814,50,50,https://www.royalroad.com/home,799,0,0
+1757440310838,799,home page-0,302,Found,Thread Group 1-13,,true,,617,405,50,50,https://www.royalroad.com/,799,0,0
+1757440311637,186,home page-1,200,OK,Thread Group 1-13,text,true,,166777,409,50,50,https://www.royalroad.com/home,162,0,0
+1757440310694,1135,home page,200,OK,Thread Group 1-20,text,true,,167690,814,50,50,https://www.royalroad.com/home,943,0,0
+1757440310694,943,home page-0,302,Found,Thread Group 1-20,,true,,615,405,50,50,https://www.royalroad.com/,943,0,0
+1757440311637,192,home page-1,200,OK,Thread Group 1-20,text,true,,167075,409,50,50,https://www.royalroad.com/home,162,0,0
+1757440311675,221,search,200,OK,Thread Group 1-2,text,true,,114611,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,199,0,0
+1757440311675,225,search,200,OK,Thread Group 1-3,text,true,,114623,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,199,0,0
+1757440310952,1018,home page,200,OK,Thread Group 1-21,text,true,,167376,814,50,50,https://www.royalroad.com/home,263,0,0
+1757440310952,263,home page-0,302,Found,Thread Group 1-21,,true,,611,405,50,50,https://www.royalroad.com/,263,0,0
+1757440311216,754,home page-1,200,OK,Thread Group 1-21,text,true,,166765,409,50,50,https://www.royalroad.com/home,738,0,0
+1757440311894,122,home page,429,Too Many Requests,Thread Group 1-18,,false,Response was null,608,405,50,50,https://www.royalroad.com/,122,0,0
+1757440311761,327,home page,200,OK,Thread Group 1-23,text,true,,167316,814,50,50,https://www.royalroad.com/home,163,0,0
+1757440311761,163,home page-0,302,Found,Thread Group 1-23,,true,,621,405,50,50,https://www.royalroad.com/,163,0,0
+1757440311924,164,home page-1,200,OK,Thread Group 1-23,text,true,,166695,409,50,50,https://www.royalroad.com/home,151,0,0
+1757440311916,234,clicking mother of learning,200,OK,Thread Group 1-39,text,true,,243711,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,197,0,0
+1757440311881,303,home page,200,OK,Thread Group 1-28,text,true,,166980,816,50,50,https://www.royalroad.com/home,129,0,0
+1757440311881,129,home page-0,302,Found,Thread Group 1-28,,true,,619,406,50,50,https://www.royalroad.com/,129,0,0
+1757440312010,174,home page-1,200,OK,Thread Group 1-28,text,true,,166361,410,50,50,https://www.royalroad.com/home,159,0,0
+1757440312423,229,clicking mother of learning,200,OK,Thread Group 1-48,text,true,,243710,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,202,0,0
+1757440311716,1113,search,200,OK,Thread Group 1-5,text,true,,114621,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,1096,0,0
+1757440311836,1003,clicking mother of learning,200,OK,Thread Group 1-44,text,true,,243703,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,970,0,0
+1757440312785,151,search,200,OK,Thread Group 1-14,text,true,,114625,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,134,0,0
+1757440312776,171,search,200,OK,Thread Group 1-7,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,136,0,0
+1757440312659,289,home page,200,OK,Thread Group 1-32,text,true,,167002,816,50,50,https://www.royalroad.com/home,124,0,0
+1757440312659,124,home page-0,302,Found,Thread Group 1-32,,true,,615,406,50,50,https://www.royalroad.com/,124,0,0
+1757440312783,165,home page-1,200,OK,Thread Group 1-32,text,true,,166387,410,50,50,https://www.royalroad.com/home,147,0,0
+1757440312783,235,clicking mother of learning,200,OK,Thread Group 1-47,text,true,,243710,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,204,0,0
+1757440312516,536,search,200,OK,Thread Group 1-8,text,true,,114636,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,521,0,0
+1757440312965,152,search,200,OK,Thread Group 1-10,text,true,,114619,466,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,140,0,0
+1757440312875,307,home page,200,OK,Thread Group 1-27,text,true,,166907,814,50,50,https://www.royalroad.com/home,130,0,0
+1757440312875,130,home page-0,302,Found,Thread Group 1-27,,true,,615,405,50,50,https://www.royalroad.com/,130,0,0
+1757440313005,177,home page-1,200,OK,Thread Group 1-27,text,true,,166292,409,50,50,https://www.royalroad.com/home,154,0,0
+1757440312934,248,clicking mother of learning,200,OK,Thread Group 1-46,text,true,,243726,438,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,208,0,0
+1757440312977,315,home page,200,OK,Thread Group 1-29,text,true,,167400,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440312977,126,home page-0,302,Found,Thread Group 1-29,,true,,619,406,50,50,https://www.royalroad.com/,126,0,0
+1757440313103,189,home page-1,200,OK,Thread Group 1-29,text,true,,166781,410,50,50,https://www.royalroad.com/home,154,0,0
+1757440313587,181,search,200,OK,Thread Group 1-1,text,true,,114618,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,166,0,0
+1757440312792,1000,home page,200,OK,Thread Group 1-30,text,true,,167277,816,50,50,https://www.royalroad.com/home,126,0,0
+1757440312792,126,home page-0,302,Found,Thread Group 1-30,,true,,619,406,50,50,https://www.royalroad.com/,126,0,0
+1757440312919,873,home page-1,200,OK,Thread Group 1-30,text,true,,166658,410,50,50,https://www.royalroad.com/home,843,0,0
+1757440313740,145,search,200,OK,Thread Group 1-9,text,true,,114615,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,135,0,0
+1757440313678,293,home page,200,OK,Thread Group 1-38,text,true,,166948,814,50,50,https://www.royalroad.com/home,124,0,0
+1757440313678,124,home page-0,302,Found,Thread Group 1-38,,true,,617,405,50,50,https://www.royalroad.com/,124,0,0
+1757440313803,168,home page-1,200,OK,Thread Group 1-38,text,true,,166331,409,50,50,https://www.royalroad.com/home,152,0,0
+1757440313224,843,home page,200,OK,Thread Group 1-31,text,true,,167044,816,50,50,https://www.royalroad.com/home,654,0,0
+1757440313224,654,home page-0,302,Found,Thread Group 1-31,,true,,617,406,50,50,https://www.royalroad.com/,654,0,0
+1757440313878,189,home page-1,200,OK,Thread Group 1-31,text,true,,166427,410,50,50,https://www.royalroad.com/home,158,0,0
+1757440313881,192,search,200,OK,Thread Group 1-6,text,true,,114628,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,157,0,0
+1757440313220,853,home page,200,OK,Thread Group 1-34,text,true,,166588,816,50,50,https://www.royalroad.com/home,658,0,0
+1757440313220,658,home page-0,302,Found,Thread Group 1-34,,true,,617,406,50,50,https://www.royalroad.com/,658,0,0
+1757440313878,195,home page-1,200,OK,Thread Group 1-34,text,true,,165971,410,50,50,https://www.royalroad.com/home,153,0,0
+1757440314030,157,search,200,OK,Thread Group 1-16,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,147,0,0
+1757440313924,314,home page,200,OK,Thread Group 1-35,text,true,,167368,816,50,50,https://www.royalroad.com/home,134,0,0
+1757440313924,134,home page-0,302,Found,Thread Group 1-35,,true,,617,406,50,50,https://www.royalroad.com/,134,0,0
+1757440314058,180,home page-1,200,OK,Thread Group 1-35,text,true,,166751,410,50,50,https://www.royalroad.com/home,163,0,0
+1757440314102,152,search,200,OK,Thread Group 1-15,text,true,,114617,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440314605,272,search,200,OK,Thread Group 1-12,text,true,,114615,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,255,0,0
+1757440314139,761,search,200,OK,Thread Group 1-11,text,true,,114621,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,749,0,0
+1757440314736,165,search,200,OK,Thread Group 1-19,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,143,0,0
+1757440314235,833,home page,200,OK,Thread Group 1-33,text,true,,166971,816,50,50,https://www.royalroad.com/home,644,0,0
+1757440314235,644,home page-0,302,Found,Thread Group 1-33,,true,,617,406,50,50,https://www.royalroad.com/,644,0,0
+1757440314879,189,home page-1,200,OK,Thread Group 1-33,text,true,,166354,410,50,50,https://www.royalroad.com/home,154,0,0
+1757440314803,305,home page,200,OK,Thread Group 1-45,text,true,,167351,814,50,50,https://www.royalroad.com/home,125,0,0
+1757440314803,125,home page-0,302,Found,Thread Group 1-45,,true,,617,405,50,50,https://www.royalroad.com/,125,0,0
+1757440314929,179,home page-1,200,OK,Thread Group 1-45,text,true,,166734,409,50,50,https://www.royalroad.com/home,159,0,0
+1757440313999,1187,home page,200,OK,Thread Group 1-36,text,true,,167055,816,50,50,https://www.royalroad.com/home,125,0,0
+1757440313999,125,home page-0,302,Found,Thread Group 1-36,,true,,619,406,50,50,https://www.royalroad.com/,125,0,0
+1757440314125,1061,home page-1,200,OK,Thread Group 1-36,text,true,,166436,410,50,50,https://www.royalroad.com/home,1046,0,0
+1757440315040,298,home page,200,OK,Thread Group 1-37,text,true,,166540,814,50,50,https://www.royalroad.com/home,128,0,0
+1757440315040,128,home page-0,302,Found,Thread Group 1-37,,true,,619,405,50,50,https://www.royalroad.com/,128,0,0
+1757440315169,169,home page-1,200,OK,Thread Group 1-37,text,true,,165921,409,50,50,https://www.royalroad.com/home,142,0,0
+1757440315244,153,search,200,OK,Thread Group 1-17,text,true,,114619,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,139,0,0
+1757440315289,124,home page,429,Too Many Requests,Thread Group 1-49,,false,Response was null,612,406,50,50,https://www.royalroad.com/,124,0,0
+1757440315159,307,home page,200,OK,Thread Group 1-43,text,true,,166941,816,50,50,https://www.royalroad.com/home,124,0,0
+1757440315159,124,home page-0,302,Found,Thread Group 1-43,,true,,617,406,50,50,https://www.royalroad.com/,124,0,0
+1757440315284,182,home page-1,200,OK,Thread Group 1-43,text,true,,166324,410,50,50,https://www.royalroad.com/home,155,0,0
+1757440315366,125,search,429,Too Many Requests,Thread Group 1-22,,false,Response was null,608,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,125,0,0
+1757440315531,127,search,429,Too Many Requests,Thread Group 1-26,,false,Response was null,608,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,127,0,0
+1757440315533,125,home page,429,Too Many Requests,Thread Group 1-42,,false,Response was null,614,406,50,50,https://www.royalroad.com/,125,0,0
+1757440314821,1066,home page,200,OK,Thread Group 1-40,text,true,,167351,816,50,50,https://www.royalroad.com/home,125,0,0
+1757440314821,125,home page-0,302,Found,Thread Group 1-40,,true,,613,406,50,50,https://www.royalroad.com/,125,0,0
+1757440314946,941,home page-1,200,OK,Thread Group 1-40,text,true,,166738,410,50,50,https://www.royalroad.com/home,919,0,0
+1757440315410,505,search,200,OK,Thread Group 1-24,text,true,,114633,467,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,483,0,0
+1757440315415,500,search,200,OK,Thread Group 1-25,text,true,,114621,468,50,50,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,478,0,0
+1757440315289,651,clicking mother of learning,200,OK,Thread Group 1-4,text,true,,243697,437,50,50,https://www.royalroad.com/fiction/21220/mother-of-learning,627,0,0
+1757440315827,171,search,200,OK,Thread Group 1-13,text,true,,114619,468,49,49,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,147,0,0
+1757440315837,164,search,200,OK,Thread Group 1-20,text,true,,114613,468,49,49,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,148,0,0
+1757440316093,123,search,429,Too Many Requests,Thread Group 1-23,,false,Response was null,610,468,49,49,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,123,0,0
+1757440315976,287,search,200,OK,Thread Group 1-21,text,true,,114619,468,49,49,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,276,0,0
+1757440315235,1051,home page,200,OK,Thread Group 1-41,text,true,,167743,816,49,49,https://www.royalroad.com/home,129,0,0
+1757440315235,129,home page-0,302,Found,Thread Group 1-41,,true,,613,406,49,49,https://www.royalroad.com/,129,0,0
+1757440315365,921,home page-1,200,OK,Thread Group 1-41,text,true,,167130,410,49,49,https://www.royalroad.com/home,906,0,0
+1757440316191,151,search,200,OK,Thread Group 1-28,text,true,,114621,469,49,49,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,140,0,0
+1757440315903,440,clicking mother of learning,200,OK,Thread Group 1-2,text,true,,243697,437,49,49,https://www.royalroad.com/fiction/21220/mother-of-learning,393,0,168
+1757440315906,452,clicking mother of learning,200,OK,Thread Group 1-3,text,true,,243714,437,48,48,https://www.royalroad.com/fiction/21220/mother-of-learning,399,0,165
+1757440316158,304,home page,200,OK,Thread Group 1-39,text,true,,167388,816,47,47,https://www.royalroad.com/home,128,0,0
+1757440316158,128,home page-0,302,Found,Thread Group 1-39,,true,,617,406,47,47,https://www.royalroad.com/,128,0,0
+1757440316286,176,home page-1,200,OK,Thread Group 1-39,text,true,,166771,410,47,47,https://www.royalroad.com/home,155,0,0
+1757440315800,1097,home page,200,OK,Thread Group 1-50,text,true,,166951,816,47,47,https://www.royalroad.com/home,130,0,0
+1757440315800,130,home page-0,302,Found,Thread Group 1-50,,true,,613,406,47,47,https://www.royalroad.com/,130,0,0
+1757440315930,967,home page-1,200,OK,Thread Group 1-50,text,true,,166338,410,47,47,https://www.royalroad.com/home,943,0,0
+1757440316022,884,search,200,OK,Thread Group 1-18,text,true,,114613,468,47,47,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,856,0,0
+1757440316835,243,clicking mother of learning,200,OK,Thread Group 1-5,text,true,,243708,436,47,47,https://www.royalroad.com/fiction/21220/mother-of-learning,218,0,25
+1757440316955,155,search,200,OK,Thread Group 1-32,text,true,,114629,469,46,46,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,135,0,0
+1757440316942,209,clicking mother of learning,200,OK,Thread Group 1-14,text,true,,243703,437,46,46,https://www.royalroad.com/fiction/21220/mother-of-learning,188,0,0
+1757440316953,238,clicking mother of learning,200,OK,Thread Group 1-7,text,true,,243726,437,45,45,https://www.royalroad.com/fiction/21220/mother-of-learning,212,0,18
+1757440317118,149,clicking mother of learning,429,Too Many Requests,Thread Group 1-10,,false,Response was null,610,435,44,44,https://www.royalroad.com/fiction/21220/mother-of-learning,149,0,23
+1757440317186,123,home page,429,Too Many Requests,Thread Group 1-46,,false,Response was null,610,406,43,43,https://www.royalroad.com/,123,0,0
+1757440317185,153,search,200,OK,Thread Group 1-27,text,true,,114619,468,43,43,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,137,0,0
+1757440316659,717,home page,200,OK,Thread Group 1-48,text,true,,166952,816,43,43,https://www.royalroad.com/home,124,0,0
+1757440316659,124,home page-0,302,Found,Thread Group 1-48,,true,,615,406,43,43,https://www.royalroad.com/,124,0,0
+1757440316784,592,home page-1,200,OK,Thread Group 1-48,text,true,,166337,410,43,43,https://www.royalroad.com/home,574,0,0
+1757440317054,354,clicking mother of learning,200,OK,Thread Group 1-8,text,true,,243721,437,43,43,https://www.royalroad.com/fiction/21220/mother-of-learning,332,0,30
+1757440317294,156,search,200,OK,Thread Group 1-29,text,true,,114624,469,42,42,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,136,0,0
+1757440316846,1076,home page,200,OK,Thread Group 1-44,text,true,,166991,816,42,42,https://www.royalroad.com/home,124,0,0
+1757440316846,124,home page-0,302,Found,Thread Group 1-44,,true,,617,406,42,42,https://www.royalroad.com/,124,0,0
+1757440316970,952,home page-1,200,OK,Thread Group 1-44,text,true,,166374,410,42,42,https://www.royalroad.com/home,932,0,0
+1757440317798,165,search,200,OK,Thread Group 1-30,text,true,,114615,469,42,42,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,146,0,0
+1757440317025,976,home page,200,OK,Thread Group 1-47,text,true,,167754,816,42,42,https://www.royalroad.com/home,813,0,0
+1757440317025,813,home page-0,302,Found,Thread Group 1-47,,true,,611,406,42,42,https://www.royalroad.com/,813,0,0
+1757440317839,162,home page-1,200,OK,Thread Group 1-47,text,true,,167143,410,42,42,https://www.royalroad.com/home,148,0,0
+1757440317774,253,clicking mother of learning,200,OK,Thread Group 1-1,text,true,,243720,437,42,42,https://www.royalroad.com/fiction/21220/mother-of-learning,229,0,25
+1757440318080,156,search,200,OK,Thread Group 1-34,text,true,,114625,469,41,41,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440318073,165,search,200,OK,Thread Group 1-31,text,true,,114621,469,41,41,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,151,0,0
+1757440318074,268,clicking mother of learning,200,OK,Thread Group 1-6,text,true,,243713,437,41,41,https://www.royalroad.com/fiction/21220/mother-of-learning,242,0,22
+1757440318245,152,search,200,OK,Thread Group 1-35,text,true,,114629,469,40,40,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,141,0,0
+1757440318188,268,clicking mother of learning,200,OK,Thread Group 1-16,text,true,,243699,437,40,40,https://www.royalroad.com/fiction/21220/mother-of-learning,245,0,21
+1757440318260,258,clicking mother of learning,200,OK,Thread Group 1-15,text,true,,243715,437,39,39,https://www.royalroad.com/fiction/21220/mother-of-learning,232,0,21
+1757440317978,996,search,200,OK,Thread Group 1-38,text,true,,114627,468,38,38,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,982,0,0
+1757440317891,1138,clicking mother of learning,200,OK,Thread Group 1-9,text,true,,243699,437,38,38,https://www.royalroad.com/fiction/21220/mother-of-learning,1112,0,21
+1757440318883,256,clicking mother of learning,200,OK,Thread Group 1-12,text,true,,243708,437,37,37,https://www.royalroad.com/fiction/21220/mother-of-learning,216,0,28
+1757440318908,256,clicking mother of learning,200,OK,Thread Group 1-19,text,true,,243710,437,36,36,https://www.royalroad.com/fiction/21220/mother-of-learning,210,0,19
+1757440318906,267,clicking mother of learning,200,OK,Thread Group 1-11,text,true,,243713,436,35,35,https://www.royalroad.com/fiction/21220/mother-of-learning,222,0,20
+1757440319073,166,search,200,OK,Thread Group 1-33,text,true,,114629,469,34,34,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,148,0,0
+1757440319114,150,search,200,OK,Thread Group 1-45,text,true,,114609,468,34,34,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,141,0,0
+1757440319189,153,search,200,OK,Thread Group 1-36,text,true,,114620,469,34,34,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,144,0,0
+1757440319343,259,search,200,OK,Thread Group 1-37,text,true,,114630,468,34,34,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,148,0,0
+1757440319474,234,search,200,OK,Thread Group 1-43,text,true,,114623,469,34,34,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,134,0,0
+1757440319402,338,clicking mother of learning,200,OK,Thread Group 1-17,text,true,,243709,437,34,34,https://www.royalroad.com/fiction/21220/mother-of-learning,302,0,23
+1757440319664,123,search,429,Too Many Requests,Thread Group 1-42,,false,Response was null,608,469,33,33,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,123,0,0
+1757440319664,123,clicking mother of learning,429,Too Many Requests,Thread Group 1-26,,false,Response was null,608,437,33,33,https://www.royalroad.com/fiction/21220/mother-of-learning,123,0,0
+1757440319416,547,search,200,OK,Thread Group 1-49,text,true,,114613,469,32,32,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,534,0,0
+1757440319497,542,clicking mother of learning,200,OK,Thread Group 1-22,text,true,,243699,437,32,32,https://www.royalroad.com/fiction/21220/mother-of-learning,513,0,20
+1757440319894,155,search,200,OK,Thread Group 1-40,text,true,,114623,469,31,31,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,142,0,0
+1757440319922,267,clicking mother of learning,200,OK,Thread Group 1-25,text,true,,243710,437,31,31,https://www.royalroad.com/fiction/21220/mother-of-learning,231,0,21
+1757440319922,279,clicking mother of learning,200,OK,Thread Group 1-24,text,true,,243728,436,30,30,https://www.royalroad.com/fiction/21220/mother-of-learning,233,0,21
+1757440320004,308,clicking mother of learning,200,OK,Thread Group 1-13,text,true,,243714,437,29,29,https://www.royalroad.com/fiction/21220/mother-of-learning,261,0,30
+1757440320006,316,clicking mother of learning,200,OK,Thread Group 1-20,text,true,,243704,437,28,28,https://www.royalroad.com/fiction/21220/mother-of-learning,264,0,29
+1757440320291,226,search,200,OK,Thread Group 1-41,text,true,,114633,469,27,27,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,217,0,0
+1757440320469,193,search,200,OK,Thread Group 1-39,text,true,,114632,469,27,27,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,172,0,0
+1757440320266,397,clicking mother of learning,200,OK,Thread Group 1-21,text,true,,243708,437,27,27,https://www.royalroad.com/fiction/21220/mother-of-learning,361,0,40
+1757440320222,531,clicking mother of learning,200,OK,Thread Group 1-23,text,true,,243710,437,26,26,https://www.royalroad.com/fiction/21220/mother-of-learning,510,0,21
+1757440320348,608,clicking mother of learning,200,OK,Thread Group 1-28,text,true,,243712,438,25,25,https://www.royalroad.com/fiction/21220/mother-of-learning,575,0,20
+1757440320901,375,search,200,OK,Thread Group 1-50,text,true,,114626,469,24,24,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,250,0,0
+1757440320912,515,clicking mother of learning,200,OK,Thread Group 1-18,text,true,,243725,437,24,24,https://www.royalroad.com/fiction/21220/mother-of-learning,491,0,23
+1757440321315,233,search,200,OK,Thread Group 1-46,text,true,,114623,469,23,23,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,204,0,0
+1757440321116,446,clicking mother of learning,200,OK,Thread Group 1-32,text,true,,243708,438,23,23,https://www.royalroad.com/fiction/21220/mother-of-learning,404,0,18
+1757440321382,245,search,200,OK,Thread Group 1-48,text,true,,114632,469,22,22,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,137,0,0
+1757440321343,308,clicking mother of learning,200,OK,Thread Group 1-27,text,true,,243716,437,22,22,https://www.royalroad.com/fiction/21220/mother-of-learning,284,0,21
+1757440321456,237,clicking mother of learning,200,OK,Thread Group 1-29,text,true,,243721,438,21,21,https://www.royalroad.com/fiction/21220/mother-of-learning,215,0,18
+1757440321928,316,search,200,OK,Thread Group 1-44,text,true,,114635,469,20,20,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,203,0,0
+1757440322007,249,search,200,OK,Thread Group 1-47,text,true,,114630,469,20,20,https://www.royalroad.com/fictions/search?title=mother%20of%20learning&globalFilters=true,237,0,0
+1757440321969,404,clicking mother of learning,200,OK,Thread Group 1-30,text,true,,243720,438,20,20,https://www.royalroad.com/fiction/21220/mother-of-learning,380,0,23
+1757440322244,255,clicking mother of learning,200,OK,Thread Group 1-31,text,true,,243697,438,19,19,https://www.royalroad.com/fiction/21220/mother-of-learning,227,0,27
+1757440322242,280,clicking mother of learning,200,OK,Thread Group 1-34,text,true,,243701,438,18,18,https://www.royalroad.com/fiction/21220/mother-of-learning,241,0,29
+1757440322402,224,clicking mother of learning,200,OK,Thread Group 1-35,text,true,,243708,438,17,17,https://www.royalroad.com/fiction/21220/mother-of-learning,201,0,16
+1757440322980,344,clicking mother of learning,200,OK,Thread Group 1-38,text,true,,243708,437,16,16,https://www.royalroad.com/fiction/21220/mother-of-learning,211,0,24
+1757440323246,255,clicking mother of learning,200,OK,Thread Group 1-33,text,true,,243706,438,15,15,https://www.royalroad.com/fiction/21220/mother-of-learning,224,0,18
+1757440323271,343,clicking mother of learning,200,OK,Thread Group 1-45,text,true,,243705,437,14,14,https://www.royalroad.com/fiction/21220/mother-of-learning,211,0,0
+1757440323344,278,clicking mother of learning,200,OK,Thread Group 1-36,text,true,,243717,438,13,13,https://www.royalroad.com/fiction/21220/mother-of-learning,234,0,20
+1757440323606,349,clicking mother of learning,200,OK,Thread Group 1-37,text,true,,243709,437,12,12,https://www.royalroad.com/fiction/21220/mother-of-learning,213,0,24
+1757440323714,356,clicking mother of learning,200,OK,Thread Group 1-43,text,true,,243708,438,11,11,https://www.royalroad.com/fiction/21220/mother-of-learning,218,0,19
+1757440323793,363,clicking mother of learning,200,OK,Thread Group 1-42,text,true,,243709,438,10,10,https://www.royalroad.com/fiction/21220/mother-of-learning,259,0,21
+1757440323969,229,clicking mother of learning,200,OK,Thread Group 1-49,text,true,,243724,438,9,9,https://www.royalroad.com/fiction/21220/mother-of-learning,194,0,0
+1757440324055,252,clicking mother of learning,200,OK,Thread Group 1-40,text,true,,243715,438,8,8,https://www.royalroad.com/fiction/21220/mother-of-learning,223,0,28
+1757440324524,426,clicking mother of learning,200,OK,Thread Group 1-41,text,true,,243719,438,7,7,https://www.royalroad.com/fiction/21220/mother-of-learning,227,0,29
+1757440324668,397,clicking mother of learning,200,OK,Thread Group 1-39,text,true,,243711,438,6,6,https://www.royalroad.com/fiction/21220/mother-of-learning,213,0,21
+1757440325281,468,clicking mother of learning,200,OK,Thread Group 1-50,text,true,,243712,438,5,5,https://www.royalroad.com/fiction/21220/mother-of-learning,338,0,26
+1757440325549,318,clicking mother of learning,200,OK,Thread Group 1-46,text,true,,243715,438,4,4,https://www.royalroad.com/fiction/21220/mother-of-learning,225,0,24
+1757440325633,319,clicking mother of learning,200,OK,Thread Group 1-48,text,true,,243705,438,3,3,https://www.royalroad.com/fiction/21220/mother-of-learning,219,0,17
+1757440326249,442,clicking mother of learning,200,OK,Thread Group 1-44,text,true,,243707,438,2,2,https://www.royalroad.com/fiction/21220/mother-of-learning,224,0,24
+1757440326261,452,clicking mother of learning,200,OK,Thread Group 1-47,text,true,,243718,438,1,1,https://www.royalroad.com/fiction/21220/mother-of-learning,325,0,20
